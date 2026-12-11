@@ -1,0 +1,61 @@
+doctor_id,registration_no,full_name,gender,department_id,specialization,qualification,experience_years,consultation_fee_inr,phone,email,is_available,joined_date
+DOC-001,SYN-APMC-10017,Dr. Padma Tiwari,Female,DEPT-01,Interventional Cardiology,"MBBS, MD, DM (Cardiology)",12,1400.00,+91-9639958838,dr.padma.tiwari1@medorchestrix.org,True,2025-09-02
+DOC-002,SYN-APMC-10034,Dr. Vasundhara Tiwari,Female,DEPT-01,Interventional Cardiology,"MBBS, MD, DM (Cardiology)",21,1600.00,+91-9989254563,dr.vasundhara.tiwari2@medorchestrix.org,True,2024-02-01
+DOC-003,SYN-APMC-10051,Dr. Pranav Deshmukh,Male,DEPT-01,Interventional Cardiology,"MBBS, MD, DM (Cardiology)",11,1400.00,+91-8990801586,dr.pranav.deshmukh3@medorchestrix.org,True,2026-04-21
+DOC-004,SYN-APMC-10068,Dr. Pavani Hegde,Female,DEPT-01,Interventional Cardiology,"MBBS, MD, DM (Cardiology)",26,1700.00,+91-8966306997,dr.pavani.hegde4@medorchestrix.org,True,2025-03-20
+DOC-005,SYN-APMC-10085,Dr. Vihaan Kondru,Male,DEPT-01,Interventional Cardiology,"MBBS, MD, DM (Cardiology)",4,1200.00,+91-7931429110,dr.vihaan.kondru5@medorchestrix.org,True,2022-07-16
+DOC-006,SYN-APMC-10102,Dr. Vihaan Sharma,Male,DEPT-02,Neurology & Stroke Care,"MBBS, MD, DM (Neurology)",10,1300.00,+91-7955176955,dr.vihaan.sharma6@medorchestrix.org,True,2025-11-17
+DOC-007,SYN-APMC-10119,Dr. Ravi Chatterjee,Male,DEPT-02,Neurology & Stroke Care,"MBBS, MD, DM (Neurology)",15,1400.00,+91-8845503389,dr.ravi.chatterjee7@medorchestrix.org,True,2021-12-05
+DOC-008,SYN-APMC-10136,Dr. Anil Syed,Male,DEPT-02,Neurology & Stroke Care,"MBBS, MD, DM (Neurology)",7,1200.00,+91-7060806024,dr.anil.syed8@medorchestrix.org,True,2026-01-04
+DOC-009,SYN-APMC-10153,Dr. Archana Kaur,Female,DEPT-02,Neurology & Stroke Care,"MBBS, MD, DM (Neurology)",15,1400.00,+91-8835808537,dr.archana.kaur9@medorchestrix.org,True,2022-07-03
+DOC-010,SYN-APMC-10170,Dr. Varun Patel,Male,DEPT-03,Orthopedic & Joint Replacement,"MBBS, MS (Orthopedics)",13,1100.00,+91-9941244663,dr.varun.patel10@medorchestrix.org,True,2021-08-05
+DOC-011,SYN-APMC-10187,Dr. Vihaan Mehta,Male,DEPT-03,Orthopedic & Joint Replacement,"MBBS, MS (Orthopedics)",24,1300.00,+91-7758966946,dr.vihaan.mehta11@medorchestrix.org,True,2025-07-16
+DOC-012,SYN-APMC-10204,Dr. Harsha Shetty,Male,DEPT-03,Orthopedic & Joint Replacement,"MBBS, MS (Orthopedics)",12,1100.00,+91-8696977837,dr.harsha.shetty12@medorchestrix.org,True,2026-01-19
+DOC-013,SYN-APMC-10221,Dr. Divya Syed,Female,DEPT-03,Orthopedic & Joint Replacement,"MBBS, MS (Orthopedics)",11,1100.00,+91-9772043515,dr.divya.syed13@medorchestrix.org,True,2024-04-28
+DOC-014,SYN-APMC-10238,Dr. Surya Bose,Male,DEPT-04,Endocrinology & Diabetology,"MBBS, MD, DM (Endocrinology)",21,1250.00,+91-9653524491,dr.surya.bose14@medorchestrix.org,True,2021-09-22
+DOC-015,SYN-APMC-10255,Dr. Harika Patel,Female,DEPT-04,Endocrinology & Diabetology,"MBBS, MD, DM (Endocrinology)",5,950.00,+91-7952339391,dr.harika.patel15@medorchestrix.org,True,2024-03-15
+DOC-016,SYN-APMC-10272,Dr. Harsha Thomas,Male,DEPT-04,Endocrinology & Diabetology,"MBBS, MD, DM (Endocrinology)",26,1350.00,+91-9338538251,dr.harsha.thomas16@medorchestrix.org,True,2022-10-11
+DOC-017,SYN-APMC-10289,Dr. Teja Mehta,Male,DEPT-05,Pediatrics & Neonatology,"MBBS, MD (Pediatrics)",8,800.00,+91-9428740864,dr.teja.mehta17@medorchestrix.org,True,2025-01-25
+DOC-018,SYN-APMC-10306,Dr. Sirisha Iyer,Female,DEPT-05,Pediatrics & Neonatology,"MBBS, MD (Pediatrics)",22,1100.00,+91-9188320463,dr.sirisha.iyer18@medorchestrix.org,True,2024-03-19
+DOC-019,SYN-APMC-10323,Dr. Subba Khan,Male,DEPT-05,Pediatrics & Neonatology,"MBBS, MD (Pediatrics)",19,1000.00,+91-9916323852,dr.subba.khan19@medorchestrix.org,True,2021-08-16
+DOC-020,SYN-APMC-10340,Dr. Surya Babu,Male,DEPT-05,Pediatrics & Neonatology,"MBBS, MD (Pediatrics)",25,1200.00,+91-9190048665,dr.surya.babu20@medorchestrix.org,True,2026-02-04
+DOC-021,SYN-APMC-10357,Dr. Daniel Mehta,Male,DEPT-06,Obstetrics & Gynecology,"MBBS, MS (OBG)",20,1200.00,+91-9484252722,dr.daniel.mehta21@medorchestrix.org,True,2021-08-17
+DOC-022,SYN-APMC-10374,Dr. Vasundhara Mishra,Female,DEPT-06,Obstetrics & Gynecology,"MBBS, MS (OBG)",7,900.00,+91-8782070937,dr.vasundhara.mishra22@medorchestrix.org,True,2022-03-30
+DOC-023,SYN-APMC-10391,Dr. Teja Krishnan,Male,DEPT-06,Obstetrics & Gynecology,"MBBS, MS (OBG)",7,900.00,+91-9468353204,dr.teja.krishnan23@medorchestrix.org,True,2025-07-26
+DOC-024,SYN-APMC-10408,Dr. Tarun Mishra,Male,DEPT-06,Obstetrics & Gynecology,"MBBS, MS (OBG)",12,1000.00,+91-8933978249,dr.tarun.mishra24@medorchestrix.org,True,2023-08-10
+DOC-025,SYN-APMC-10425,Dr. Archana Pillai,Female,DEPT-07,Emergency & Trauma Medicine,"MBBS, MD (Emergency Medicine)",24,1150.00,+91-8991734598,dr.archana.pillai25@medorchestrix.org,True,2025-05-03
+DOC-026,SYN-APMC-10442,Dr. Gopal Babu,Male,DEPT-07,Emergency & Trauma Medicine,"MBBS, MD (Emergency Medicine)",21,1150.00,+91-7981182864,dr.gopal.babu26@medorchestrix.org,True,2021-04-20
+DOC-027,SYN-APMC-10459,Dr. Rohan Malhotra,Male,DEPT-07,Emergency & Trauma Medicine,"MBBS, MD (Emergency Medicine)",4,750.00,+91-9958718453,dr.rohan.malhotra27@medorchestrix.org,True,2021-07-11
+DOC-028,SYN-APMC-10476,Dr. Ritu Shah,Female,DEPT-07,Emergency & Trauma Medicine,"MBBS, MD (Emergency Medicine)",5,850.00,+91-9686149359,dr.ritu.shah28@medorchestrix.org,True,2021-02-21
+DOC-029,SYN-APMC-10493,Dr. Tarun Malhotra,Male,DEPT-07,Emergency & Trauma Medicine,"MBBS, MD (Emergency Medicine)",6,850.00,+91-7981498611,dr.tarun.malhotra29@medorchestrix.org,True,2022-02-27
+DOC-030,SYN-APMC-10510,Dr. Varun Joshi,Male,DEPT-08,Internal Medicine,"MBBS, MD (General Medicine)",21,1000.00,+91-9745575298,dr.varun.joshi30@medorchestrix.org,True,2023-06-30
+DOC-031,SYN-APMC-10527,Dr. Sana Deshmukh,Female,DEPT-08,Internal Medicine,"MBBS, MD (General Medicine)",21,1000.00,+91-7936998038,dr.sana.deshmukh31@medorchestrix.org,True,2022-06-15
+DOC-032,SYN-APMC-10544,Dr. Varun Hegde,Male,DEPT-08,Internal Medicine,"MBBS, MD (General Medicine)",15,900.00,+91-9079467853,dr.varun.hegde32@medorchestrix.org,True,2023-12-03
+DOC-033,SYN-APMC-10561,Dr. Vamsi Raju,Male,DEPT-08,Internal Medicine,"MBBS, MD (General Medicine)",14,800.00,+91-9888961459,dr.vamsi.raju33@medorchestrix.org,True,2023-05-07
+DOC-034,SYN-APMC-10578,Dr. Vamsi Reddy,Male,DEPT-08,Internal Medicine,"MBBS, MD (General Medicine)",6,700.00,+91-8694705205,dr.vamsi.reddy34@medorchestrix.org,True,2026-02-14
+DOC-035,SYN-APMC-10595,Dr. Sai Yeluri,Male,DEPT-08,Internal Medicine,"MBBS, MD (General Medicine)",14,800.00,+91-9979008866,dr.sai.yeluri35@medorchestrix.org,True,2025-02-12
+DOC-036,SYN-APMC-10612,Dr. Gautam Deshmukh,Male,DEPT-09,General & Laparoscopic Surgery,"MBBS, MS (General Surgery)",21,1250.00,+91-9786644106,dr.gautam.deshmukh36@medorchestrix.org,True,2023-03-22
+DOC-037,SYN-APMC-10629,Dr. Madhav Joshi,Male,DEPT-09,General & Laparoscopic Surgery,"MBBS, MS (General Surgery)",17,1150.00,+91-9622660194,dr.madhav.joshi37@medorchestrix.org,True,2025-11-28
+DOC-038,SYN-APMC-10646,Dr. Rekha Verma,Female,DEPT-09,General & Laparoscopic Surgery,"MBBS, MS (General Surgery)",17,1150.00,+91-9017270733,dr.rekha.verma38@medorchestrix.org,True,2022-09-04
+DOC-039,SYN-APMC-10663,Dr. Kalyani Varma,Female,DEPT-09,General & Laparoscopic Surgery,"MBBS, MS (General Surgery)",5,950.00,+91-9155540424,dr.kalyani.varma39@medorchestrix.org,True,2021-12-18
+DOC-040,SYN-APMC-10680,Dr. Pooja Kulkarni,Female,DEPT-10,Pulmonary & Critical Care,"MBBS, MD (Pulmonology)",10,1100.00,+91-8970211891,dr.pooja.kulkarni40@medorchestrix.org,True,2025-08-31
+DOC-041,SYN-APMC-10697,Dr. Vihaan Mehta,Male,DEPT-10,Pulmonary & Critical Care,"MBBS, MD (Pulmonology)",11,1100.00,+91-7720117988,dr.vihaan.mehta41@medorchestrix.org,True,2023-12-20
+DOC-042,SYN-APMC-10714,Dr. Lavanya Varma,Female,DEPT-10,Pulmonary & Critical Care,"MBBS, MD (Pulmonology)",5,1000.00,+91-8782556484,dr.lavanya.varma42@medorchestrix.org,True,2021-10-06
+DOC-043,SYN-APMC-10731,Dr. Pranav Bezawada,Male,DEPT-10,Pulmonary & Critical Care,"MBBS, MD (Pulmonology)",11,1100.00,+91-9764547971,dr.pranav.bezawada43@medorchestrix.org,True,2023-09-24
+DOC-044,SYN-APMC-10748,Dr. Mohan Kaur,Male,DEPT-11,Medical Gastroenterology,"MBBS, MD, DM (Gastroenterology)",5,1100.00,+91-9760864911,dr.mohan.kaur44@medorchestrix.org,True,2026-06-10
+DOC-045,SYN-APMC-10765,Dr. Meera Kolakaluri,Female,DEPT-11,Medical Gastroenterology,"MBBS, MD, DM (Gastroenterology)",18,1300.00,+91-9466775103,dr.meera.kolakaluri45@medorchestrix.org,True,2022-07-19
+DOC-046,SYN-APMC-10782,Dr. Lavanya Shetty,Female,DEPT-11,Medical Gastroenterology,"MBBS, MD, DM (Gastroenterology)",26,1500.00,+91-9030776478,dr.lavanya.shetty46@medorchestrix.org,True,2025-05-22
+DOC-047,SYN-APMC-10799,Dr. Rajesh George,Male,DEPT-12,Nephrology & Dialysis,"MBBS, MD, DM (Nephrology)",21,1400.00,+91-9852091325,dr.rajesh.george47@medorchestrix.org,True,2026-02-17
+DOC-048,SYN-APMC-10816,Dr. Prakash Khan,Male,DEPT-12,Nephrology & Dialysis,"MBBS, MD, DM (Nephrology)",20,1400.00,+91-9717634247,dr.prakash.khan48@medorchestrix.org,True,2021-01-24
+DOC-049,SYN-APMC-10833,Dr. Shankar Prasad,Male,DEPT-12,Nephrology & Dialysis,"MBBS, MD, DM (Nephrology)",6,1100.00,+91-8819121552,dr.shankar.prasad49@medorchestrix.org,True,2022-09-01
+DOC-050,SYN-APMC-10850,Dr. Fatima Sastry,Female,DEPT-13,Medical Oncology,"MBBS, MD, DM (Oncology)",22,1700.00,+91-9687701200,dr.fatima.sastry50@medorchestrix.org,True,2023-02-13
+DOC-051,SYN-APMC-10867,Dr. Pranav Gupta,Male,DEPT-13,Medical Oncology,"MBBS, MD, DM (Oncology)",25,1800.00,+91-8885863473,dr.pranav.gupta51@medorchestrix.org,True,2023-07-10
+DOC-052,SYN-APMC-10884,Dr. Aarav Deshmukh,Male,DEPT-13,Medical Oncology,"MBBS, MD, DM (Oncology)",25,1800.00,+91-8652169044,dr.aarav.deshmukh52@medorchestrix.org,True,2025-02-11
+DOC-053,SYN-APMC-10901,Dr. Subba Shetty,Male,DEPT-14,Dermatology & Venereology,"MBBS, MD (Dermatology)",24,1050.00,+91-9471367643,dr.subba.shetty53@medorchestrix.org,True,2024-09-05
+DOC-054,SYN-APMC-10918,Dr. Anitha Reddy,Female,DEPT-14,Dermatology & Venereology,"MBBS, MD (Dermatology)",18,950.00,+91-8885563727,dr.anitha.reddy54@medorchestrix.org,True,2025-11-22
+DOC-055,SYN-APMC-10935,Dr. Harsha Khan,Male,DEPT-14,Dermatology & Venereology,"MBBS, MD (Dermatology)",12,850.00,+91-9756843172,dr.harsha.khan55@medorchestrix.org,True,2021-07-06
+DOC-056,SYN-APMC-10952,Dr. Chaitanya Mukherjee,Male,DEPT-15,Otorhinolaryngology (ENT),"MBBS, MS (ENT)",13,850.00,+91-9768812137,dr.chaitanya.mukherjee56@medorchestrix.org,True,2021-10-11
+DOC-057,SYN-APMC-10969,Dr. Ritu Kaur,Female,DEPT-15,Otorhinolaryngology (ENT),"MBBS, MS (ENT)",24,1050.00,+91-8911049999,dr.ritu.kaur57@medorchestrix.org,True,2022-09-16
+DOC-058,SYN-APMC-10986,Dr. Ritu Shetty,Female,DEPT-16,Radiology & Imaging,"MBBS, MD (Radiodiagnosis)",7,900.00,+91-7028024248,dr.ritu.shetty58@medorchestrix.org,True,2024-12-20
+DOC-059,SYN-APMC-11003,Dr. Ravi Tiwari,Male,DEPT-16,Radiology & Imaging,"MBBS, MD (Radiodiagnosis)",21,1200.00,+91-9746553958,dr.ravi.tiwari59@medorchestrix.org,True,2024-11-14
+DOC-060,SYN-APMC-11020,Dr. Pavani Krishnan,Female,DEPT-16,Radiology & Imaging,"MBBS, MD (Radiodiagnosis)",10,1000.00,+91-8795125977,dr.pavani.krishnan60@medorchestrix.org,True,2021-09-02

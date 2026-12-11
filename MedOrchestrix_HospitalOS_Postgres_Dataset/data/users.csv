@@ -1,0 +1,92 @@
+user_id,username,email,full_name,role_id,linked_entity_type,linked_entity_id,is_active,created_at
+USR-0001,superadmin.hospitalos,superadmin@medorchestrix.org,Karthikeya Varma (Super Admin),ROLE-08,SYSTEM,,True,2025-01-10T12:30:00+05:30
+USR-0002,admin.stf-113,joseph.rao.113@medorchestrix.org,Joseph Rao,ROLE-03,STAFF,STF-113,True,2025-07-29T12:30:00+05:30
+USR-0003,admin.stf-114,gopal.raju.114@medorchestrix.org,Gopal Raju,ROLE-03,STAFF,STF-114,True,2025-07-29T12:30:00+05:30
+USR-0004,admin.stf-115,teja.nair.115@medorchestrix.org,Teja Nair,ROLE-03,STAFF,STF-115,True,2025-07-29T12:30:00+05:30
+USR-0005,admin.stf-116,imran.singh.116@medorchestrix.org,Imran Singh,ROLE-03,STAFF,STF-116,True,2025-07-29T12:30:00+05:30
+USR-0006,doc.doc-001,dr.padma.tiwari1@medorchestrix.org,Dr. Padma Tiwari,ROLE-01,DOCTOR,DOC-001,True,2025-11-06T12:30:00+05:30
+USR-0007,doc.doc-002,dr.vasundhara.tiwari2@medorchestrix.org,Dr. Vasundhara Tiwari,ROLE-01,DOCTOR,DOC-002,True,2025-11-06T12:30:00+05:30
+USR-0008,doc.doc-003,dr.pranav.deshmukh3@medorchestrix.org,Dr. Pranav Deshmukh,ROLE-01,DOCTOR,DOC-003,True,2025-11-06T12:30:00+05:30
+USR-0009,doc.doc-004,dr.pavani.hegde4@medorchestrix.org,Dr. Pavani Hegde,ROLE-01,DOCTOR,DOC-004,True,2025-11-06T12:30:00+05:30
+USR-0010,doc.doc-005,dr.vihaan.kondru5@medorchestrix.org,Dr. Vihaan Kondru,ROLE-01,DOCTOR,DOC-005,True,2025-11-06T12:30:00+05:30
+USR-0011,doc.doc-006,dr.vihaan.sharma6@medorchestrix.org,Dr. Vihaan Sharma,ROLE-01,DOCTOR,DOC-006,True,2025-11-06T12:30:00+05:30
+USR-0012,doc.doc-007,dr.ravi.chatterjee7@medorchestrix.org,Dr. Ravi Chatterjee,ROLE-01,DOCTOR,DOC-007,True,2025-11-06T12:30:00+05:30
+USR-0013,doc.doc-008,dr.anil.syed8@medorchestrix.org,Dr. Anil Syed,ROLE-01,DOCTOR,DOC-008,True,2025-11-06T12:30:00+05:30
+USR-0014,doc.doc-009,dr.archana.kaur9@medorchestrix.org,Dr. Archana Kaur,ROLE-01,DOCTOR,DOC-009,True,2025-11-06T12:30:00+05:30
+USR-0015,doc.doc-010,dr.varun.patel10@medorchestrix.org,Dr. Varun Patel,ROLE-01,DOCTOR,DOC-010,True,2025-11-06T12:30:00+05:30
+USR-0016,doc.doc-011,dr.vihaan.mehta11@medorchestrix.org,Dr. Vihaan Mehta,ROLE-01,DOCTOR,DOC-011,True,2025-11-06T12:30:00+05:30
+USR-0017,doc.doc-012,dr.harsha.shetty12@medorchestrix.org,Dr. Harsha Shetty,ROLE-01,DOCTOR,DOC-012,True,2025-11-06T12:30:00+05:30
+USR-0018,doc.doc-013,dr.divya.syed13@medorchestrix.org,Dr. Divya Syed,ROLE-01,DOCTOR,DOC-013,True,2025-11-06T12:30:00+05:30
+USR-0019,doc.doc-014,dr.surya.bose14@medorchestrix.org,Dr. Surya Bose,ROLE-01,DOCTOR,DOC-014,True,2025-11-06T12:30:00+05:30
+USR-0020,doc.doc-015,dr.harika.patel15@medorchestrix.org,Dr. Harika Patel,ROLE-01,DOCTOR,DOC-015,True,2025-11-06T12:30:00+05:30
+USR-0021,doc.doc-016,dr.harsha.thomas16@medorchestrix.org,Dr. Harsha Thomas,ROLE-01,DOCTOR,DOC-016,True,2025-11-06T12:30:00+05:30
+USR-0022,doc.doc-017,dr.teja.mehta17@medorchestrix.org,Dr. Teja Mehta,ROLE-01,DOCTOR,DOC-017,True,2025-11-06T12:30:00+05:30
+USR-0023,doc.doc-018,dr.sirisha.iyer18@medorchestrix.org,Dr. Sirisha Iyer,ROLE-01,DOCTOR,DOC-018,True,2025-11-06T12:30:00+05:30
+USR-0024,doc.doc-019,dr.subba.khan19@medorchestrix.org,Dr. Subba Khan,ROLE-01,DOCTOR,DOC-019,True,2025-11-06T12:30:00+05:30
+USR-0025,doc.doc-020,dr.surya.babu20@medorchestrix.org,Dr. Surya Babu,ROLE-01,DOCTOR,DOC-020,True,2025-11-06T12:30:00+05:30
+USR-0026,doc.doc-021,dr.daniel.mehta21@medorchestrix.org,Dr. Daniel Mehta,ROLE-01,DOCTOR,DOC-021,True,2025-11-06T12:30:00+05:30
+USR-0027,doc.doc-022,dr.vasundhara.mishra22@medorchestrix.org,Dr. Vasundhara Mishra,ROLE-01,DOCTOR,DOC-022,True,2025-11-06T12:30:00+05:30
+USR-0028,doc.doc-023,dr.teja.krishnan23@medorchestrix.org,Dr. Teja Krishnan,ROLE-01,DOCTOR,DOC-023,True,2025-11-06T12:30:00+05:30
+USR-0029,doc.doc-024,dr.tarun.mishra24@medorchestrix.org,Dr. Tarun Mishra,ROLE-01,DOCTOR,DOC-024,True,2025-11-06T12:30:00+05:30
+USR-0030,doc.doc-025,dr.archana.pillai25@medorchestrix.org,Dr. Archana Pillai,ROLE-01,DOCTOR,DOC-025,True,2025-11-06T12:30:00+05:30
+USR-0031,nurse.stf-057,mary.sheikh.57@medorchestrix.org,Mary Sheikh,ROLE-02,STAFF,STF-057,True,2025-12-26T12:30:00+05:30
+USR-0032,nurse.stf-058,shreya.singh.58@medorchestrix.org,Shreya Singh,ROLE-02,STAFF,STF-058,True,2025-12-26T12:30:00+05:30
+USR-0033,nurse.stf-059,archana.hegde.59@medorchestrix.org,Archana Hegde,ROLE-02,STAFF,STF-059,True,2025-12-26T12:30:00+05:30
+USR-0034,nurse.stf-060,vasundhara.singh.60@medorchestrix.org,Vasundhara Singh,ROLE-02,STAFF,STF-060,True,2025-12-26T12:30:00+05:30
+USR-0035,nurse.stf-061,sowmya.yeluri.61@medorchestrix.org,Sowmya Yeluri,ROLE-02,STAFF,STF-061,True,2025-12-26T12:30:00+05:30
+USR-0036,nurse.stf-001,sneha.iyer.1@medorchestrix.org,Sneha Iyer,ROLE-02,STAFF,STF-001,True,2025-12-26T12:30:00+05:30
+USR-0037,nurse.stf-002,bhavani.tiwari.2@medorchestrix.org,Bhavani Tiwari,ROLE-02,STAFF,STF-002,True,2025-12-26T12:30:00+05:30
+USR-0038,nurse.stf-003,deepthi.george.3@medorchestrix.org,Deepthi George,ROLE-02,STAFF,STF-003,True,2025-12-26T12:30:00+05:30
+USR-0039,nurse.stf-004,jyothi.rao.4@medorchestrix.org,Jyothi Rao,ROLE-02,STAFF,STF-004,True,2025-12-26T12:30:00+05:30
+USR-0040,nurse.stf-005,kalyani.naidu.5@medorchestrix.org,Kalyani Naidu,ROLE-02,STAFF,STF-005,True,2025-12-26T12:30:00+05:30
+USR-0041,nurse.stf-006,sravani.malhotra.6@medorchestrix.org,Sravani Malhotra,ROLE-02,STAFF,STF-006,True,2025-12-26T12:30:00+05:30
+USR-0042,nurse.stf-007,kiran.raju.7@medorchestrix.org,Kiran Raju,ROLE-02,STAFF,STF-007,True,2025-12-26T12:30:00+05:30
+USR-0043,nurse.stf-008,lavanya.sen.8@medorchestrix.org,Lavanya Sen,ROLE-02,STAFF,STF-008,True,2025-12-26T12:30:00+05:30
+USR-0044,nurse.stf-009,grace.khan.9@medorchestrix.org,Grace Khan,ROLE-02,STAFF,STF-009,True,2025-12-26T12:30:00+05:30
+USR-0045,nurse.stf-010,teja.hegde.10@medorchestrix.org,Teja Hegde,ROLE-02,STAFF,STF-010,True,2025-12-26T12:30:00+05:30
+USR-0046,recep.stf-097,anita.murthy.97@medorchestrix.org,Anita Murthy,ROLE-04,STAFF,STF-097,True,2026-02-14T12:30:00+05:30
+USR-0047,recep.stf-098,sneha.kammari.98@medorchestrix.org,Sneha Kammari,ROLE-04,STAFF,STF-098,True,2026-02-14T12:30:00+05:30
+USR-0048,recep.stf-099,subba.raju.99@medorchestrix.org,Subba Raju,ROLE-04,STAFF,STF-099,True,2026-02-14T12:30:00+05:30
+USR-0049,recep.stf-100,sai.kolakaluri.100@medorchestrix.org,Sai Kolakaluri,ROLE-04,STAFF,STF-100,True,2026-02-14T12:30:00+05:30
+USR-0050,recep.stf-101,deepthi.kaur.101@medorchestrix.org,Deepthi Kaur,ROLE-04,STAFF,STF-101,True,2026-02-14T12:30:00+05:30
+USR-0051,pharm.stf-085,madhavi.rao.85@medorchestrix.org,Madhavi Rao,ROLE-06,STAFF,STF-085,True,2026-02-14T12:30:00+05:30
+USR-0052,pharm.stf-086,pavani.joshi.86@medorchestrix.org,Pavani Joshi,ROLE-06,STAFF,STF-086,True,2026-02-14T12:30:00+05:30
+USR-0053,pharm.stf-087,harsha.kammari.87@medorchestrix.org,Harsha Kammari,ROLE-06,STAFF,STF-087,True,2026-02-14T12:30:00+05:30
+USR-0054,pharm.stf-088,krishna.menon.88@medorchestrix.org,Krishna Menon,ROLE-06,STAFF,STF-088,True,2026-02-14T12:30:00+05:30
+USR-0055,pharm.stf-089,surya.kolakaluri.89@medorchestrix.org,Surya Kolakaluri,ROLE-06,STAFF,STF-089,True,2026-02-14T12:30:00+05:30
+USR-0056,inv.stf-107,varun.menon.107@medorchestrix.org,Varun Menon,ROLE-07,STAFF,STF-107,True,2026-02-14T12:30:00+05:30
+USR-0057,inv.stf-108,akhil.agarwal.108@medorchestrix.org,Akhil Agarwal,ROLE-07,STAFF,STF-108,True,2026-02-14T12:30:00+05:30
+USR-0058,inv.stf-109,rekha.kaur.109@medorchestrix.org,Rekha Kaur,ROLE-07,STAFF,STF-109,True,2026-02-14T12:30:00+05:30
+USR-0059,inv.stf-110,anitha.shetty.110@medorchestrix.org,Anitha Shetty,ROLE-07,STAFF,STF-110,True,2026-02-14T12:30:00+05:30
+USR-0060,inv.stf-111,vasundhara.babu.111@medorchestrix.org,Vasundhara Babu,ROLE-07,STAFF,STF-111,True,2026-02-14T12:30:00+05:30
+USR-0061,inv.stf-112,kavya.murthy.112@medorchestrix.org,Kavya Murthy,ROLE-07,STAFF,STF-112,True,2026-02-14T12:30:00+05:30
+USR-0062,pat.pat-00001,sunita.thomas.1@example-syn.in,Sunita Thomas,ROLE-05,PATIENT,PAT-00001,True,2026-08-13T12:30:00+05:30
+USR-0063,pat.pat-00002,sirisha.deshmukh.2@example-syn.in,Sirisha Deshmukh,ROLE-05,PATIENT,PAT-00002,True,2026-08-13T12:30:00+05:30
+USR-0064,pat.pat-00003,madhav.raju.3@example-syn.in,Madhav Raju,ROLE-05,PATIENT,PAT-00003,True,2026-08-13T12:30:00+05:30
+USR-0065,pat.pat-00004,keerthi.yeluri.4@example-syn.in,Keerthi Yeluri,ROLE-05,PATIENT,PAT-00004,True,2026-08-13T12:30:00+05:30
+USR-0066,pat.pat-00005,anil.sharma.5@example-syn.in,Anil Sharma,ROLE-05,PATIENT,PAT-00005,True,2026-08-13T12:30:00+05:30
+USR-0067,pat.pat-00006,pooja.kaur.6@example-syn.in,Pooja Kaur,ROLE-05,PATIENT,PAT-00006,True,2026-08-13T12:30:00+05:30
+USR-0068,pat.pat-00007,aarav.kolakaluri.7@example-syn.in,Aarav Kolakaluri,ROLE-05,PATIENT,PAT-00007,True,2026-08-13T12:30:00+05:30
+USR-0069,pat.pat-00008,sujatha.shetty.8@example-syn.in,Sujatha Shetty,ROLE-05,PATIENT,PAT-00008,True,2026-08-13T12:30:00+05:30
+USR-0070,pat.pat-00009,pranav.shah.9@example-syn.in,Pranav Shah,ROLE-05,PATIENT,PAT-00009,True,2026-08-13T12:30:00+05:30
+USR-0071,pat.pat-00010,aarav.yeluri.10@example-syn.in,Aarav Yeluri,ROLE-05,PATIENT,PAT-00010,True,2026-08-13T12:30:00+05:30
+USR-0072,pat.pat-00011,ritu.naidu.11@example-syn.in,Ritu Naidu,ROLE-05,PATIENT,PAT-00011,True,2026-08-13T12:30:00+05:30
+USR-0073,pat.pat-00012,pooja.maddali.12@example-syn.in,Pooja Maddali,ROLE-05,PATIENT,PAT-00012,True,2026-08-13T12:30:00+05:30
+USR-0074,pat.pat-00013,sai.nair.13@example-syn.in,Sai Nair,ROLE-05,PATIENT,PAT-00013,True,2026-08-13T12:30:00+05:30
+USR-0075,pat.pat-00014,daniel.mishra.14@example-syn.in,Daniel Mishra,ROLE-05,PATIENT,PAT-00014,True,2026-08-13T12:30:00+05:30
+USR-0076,pat.pat-00015,sunita.thomas.15@example-syn.in,Sunita Thomas,ROLE-05,PATIENT,PAT-00015,True,2026-08-13T12:30:00+05:30
+USR-0077,pat.pat-00016,sunita.kondru.16@example-syn.in,Sunita Kondru,ROLE-05,PATIENT,PAT-00016,True,2026-08-13T12:30:00+05:30
+USR-0078,pat.pat-00017,thomas.verma.17@example-syn.in,Thomas Verma,ROLE-05,PATIENT,PAT-00017,True,2026-08-13T12:30:00+05:30
+USR-0079,pat.pat-00018,abhinav.deshmukh.18@example-syn.in,Abhinav Deshmukh,ROLE-05,PATIENT,PAT-00018,True,2026-08-13T12:30:00+05:30
+USR-0080,pat.pat-00019,padma.menon.19@example-syn.in,Padma Menon,ROLE-05,PATIENT,PAT-00019,True,2026-08-13T12:30:00+05:30
+USR-0081,pat.pat-00020,pavani.verma.20@example-syn.in,Pavani Verma,ROLE-05,PATIENT,PAT-00020,True,2026-08-13T12:30:00+05:30
+USR-0082,pat.pat-00021,mohammed.kaur.21@example-syn.in,Mohammed Kaur,ROLE-05,PATIENT,PAT-00021,True,2026-08-13T12:30:00+05:30
+USR-0083,pat.pat-00022,rohan.sen.22@example-syn.in,Rohan Sen,ROLE-05,PATIENT,PAT-00022,True,2026-08-13T12:30:00+05:30
+USR-0084,pat.pat-00023,sana.babu.23@example-syn.in,Sana Babu,ROLE-05,PATIENT,PAT-00023,True,2026-08-13T12:30:00+05:30
+USR-0085,pat.pat-00024,anil.verma.24@example-syn.in,Anil Verma,ROLE-05,PATIENT,PAT-00024,True,2026-08-13T12:30:00+05:30
+USR-0086,pat.pat-00025,neha.thomas.25@example-syn.in,Neha Thomas,ROLE-05,PATIENT,PAT-00025,True,2026-08-13T12:30:00+05:30
+USR-0087,pat.pat-00026,vivek.das.26@example-syn.in,Vivek Das,ROLE-05,PATIENT,PAT-00026,True,2026-08-13T12:30:00+05:30
+USR-0088,pat.pat-00027,sai.hegde.27@example-syn.in,Sai Hegde,ROLE-05,PATIENT,PAT-00027,True,2026-08-13T12:30:00+05:30
+USR-0089,pat.pat-00028,amit.iyer.28@example-syn.in,Amit Iyer,ROLE-05,PATIENT,PAT-00028,True,2026-08-13T12:30:00+05:30
+USR-0090,pat.pat-00029,raghav.verma.29@example-syn.in,Raghav Verma,ROLE-05,PATIENT,PAT-00029,True,2026-08-13T12:30:00+05:30
+USR-0091,pat.pat-00030,swathi.bezawada.30@example-syn.in,Swathi Bezawada,ROLE-05,PATIENT,PAT-00030,True,2026-08-13T12:30:00+05:30

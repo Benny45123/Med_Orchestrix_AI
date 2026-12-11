@@ -1,0 +1,13 @@
+ward_id,ward_code,ward_name,department_id,ward_type,floor_number,total_beds,nurse_station_phone
+WARD-01,CICU,Cardiac Intensive Care Unit,DEPT-01,ICU,3,18,3011
+WARD-02,MICU,Medical Intensive Care Unit,DEPT-08,ICU,1,20,1051
+WARD-03,NICU-N,Neuro Intensive Care Unit,DEPT-02,ICU,4,14,4011
+WARD-04,PICU,Pediatric Intensive Care Unit,DEPT-05,PICU,3,12,3051
+WARD-05,ER-OBS,Emergency Observation Bay,DEPT-07,EMERGENCY_OBS,0,16,1001
+WARD-06,GEN-M,General Medicine Male Ward,DEPT-08,GENERAL,1,24,1052
+WARD-07,GEN-F,General Medicine Female Ward,DEPT-08,GENERAL,1,24,1053
+WARD-08,SURG-W,Surgical & Orthopedic Ward,DEPT-09,SEMI_PRIVATE,2,22,2101
+WARD-09,MAT-W,Maternity & Gynecology Ward,DEPT-06,MATERNITY,3,16,3101
+WARD-10,PULM-W,Pulmonology & Respiratory Ward,DEPT-10,SEMI_PRIVATE,4,12,4051
+WARD-11,ONCO-W,Oncology Daycare & Inpatient Ward,DEPT-13,PRIVATE,5,10,5011
+WARD-12,PVT-DLX,Private Deluxe Suites,DEPT-01,PRIVATE,5,12,5020

@@ -1,0 +1,154 @@
+policy_id,policy_code,title,category,department_scope,version,effective_date,owner_role,content_markdown
+POL-01,SOP-EMR-001,Emergency Triage & 5-Level ESI Protocol,Emergency Care,Emergency Medicine,v3.2,2026-01-15,ADMINISTRATOR,"# Emergency Triage & 5-Level ESI Protocol
+
+## Purpose
+Standardize rapid assessment of all patients arriving at MedOrchestrix Emergency Department.
+
+## Triage Levels
+- **Level 1 (Resuscitation)**: Immediate life-saving intervention (cardiac arrest, severe trauma, SpO2 < 85%). Door-to-doctor time: **0 minutes**.
+- **Level 2 (Emergent)**: High-risk chest pain, acute stroke symptoms, sepsis, severe respiratory distress. Target evaluation: **<= 10 minutes**.
+- **Level 3 (Urgent)**: Stable patients requiring 2+ diagnostic resources (labs, imaging, IV meds). Target: **<= 30 minutes**.
+- **Level 4–5 (Less Urgent / Non-Urgent)**: Single resource or minor OPD care. Target: **<= 60 minutes**.
+
+## Escalation Rule
+If Emergency Observation Bay occupancy exceeds **85%**, the Operations Agent must notify the Duty Administrator to expedite inpatient step-downs."
+POL-02,SOP-ICU-002,"ICU Admission, Bed Escalation & Step-Down Policy",Critical Care,Cardiology & MICU,v2.4,2026-02-01,ADMINISTRATOR,"# ICU Admission, Bed Escalation & Step-Down Policy
+
+## Capacity Thresholds
+- **Green (< 75% occupancy)**: Normal admissions.
+- **Amber (75%–89% occupancy)**: Review all inpatients with length-of-stay > 4 days for step-down eligibility.
+- **Red (>= 90% occupancy)**: Trigger Bed Escalation Protocol. Attending doctors must prioritize `DISCHARGE_PENDING` clearances within 2 hours, and Operations Agent may propose step-down transfers requiring **Administrator human approval**.
+
+## Mandatory Criteria for Step-Down
+1. Hemodynamically stable without vasopressors for >= 24 hours.
+2. SpO2 >= 94% on room air or <= 2L/min nasal cannula.
+3. No pending STAT critical lab abnormalities."
+POL-03,SOP-LAB-003,Critical Laboratory Value Reporting & TAT Escalation,Diagnostics,Radiology & Diagnostics,v2.1,2026-01-10,ADMINISTRATOR,"# Critical Laboratory Value Reporting & TAT Escalation
+
+## Turnaround Time (TAT) Targets
+- **STAT Orders** (Troponin-I, ABG, Urgent CBC/Electrolytes): **<= 60 minutes**.
+- **URGENT Orders**: **<= 2 hours**.
+- **ROUTINE Orders**: **<= 4–6 hours**.
+
+## Critical Value Read-Back Rule
+Any result flagged `CRITICAL` (e.g., K+ > 6.0 or < 2.8 mEq/L, Troponin-I > 50 ng/L, Platelets < 50,000/uL, Glucose < 50 or > 400 mg/dL) must be communicated to the ordering physician within **15 minutes** and logged in the audit trail.
+
+## Backlog Mitigation
+When open STAT/URGENT orders exceed 20 or average pending time exceeds 1.5x TAT, authorize overtime lab technician staffing with Administrator sign-off."
+POL-04,SOP-PHM-004,"Pharmacy Schedule H1, Narcotics & Expiry Control SOP",Pharmacy,Pharmacy,v3.0,2026-03-01,PHARMACIST,"# Pharmacy Schedule H1, Narcotics & Expiry Control SOP
+
+## Controlled Drug Dispensing
+- **Schedule H1 Antibiotics** (Meropenem, Ceftriaxone, Piperacillin-Tazobactam) require valid physician diagnosis and antimicrobial stewardship logging.
+- **Narcotics** (Morphine Sulfate) are stored in the locked Narcotics Vault and require dual-sign verification.
+
+## Allergy Cross-Check
+Before dispensing, the Pharmacy Agent must verify `patient_allergies`. Severe drug allergy conflicts block auto-dispensing and create a `FLAG_DRUG_ALLERGY_OVERRIDE_REVIEW` approval request for the prescribing doctor.
+
+## Expiry & Stock Thresholds
+- **NEAR_EXPIRY**: Batches expiring within **45 days** are flagged for FEFO (First-Expired, First-Out) priority.
+- **EXPIRED**: Immediately quarantined; dispensing is strictly prohibited.
+- **LOW_STOCK / OUT_OF_STOCK**: Auto-draft purchase order when quantity falls below `reorder_level`."
+POL-05,SOP-NRS-005,Nurse Shift Handover (SBAR) & Workload Ratio Policy,Nursing,All Wards,v2.0,2026-01-20,NURSE,"# Nurse Shift Handover (SBAR) & Workload Ratio Policy
+
+## Standard SBAR Format
+Every shift change (07:00, 15:00, 23:00 IST) requires a documented `SHIFT_HANDOVER` note covering:
+1. **S (Situation)**: Patient name, bed code, primary diagnosis.
+2. **B (Background)**: Allergies, key procedures, recent critical labs.
+3. **A (Assessment)**: Latest vitals and clinical trend.
+4. **R (Recommendation)**: Pending/overdue nursing tasks and discharge readiness.
+
+## Safe Nurse-to-Patient Ratios
+- **ICU / PICU**: 1:1 to 1:2 (maximum 1:3 during surge with Head Nurse approval).
+- **Emergency Observation**: 1:4.
+- **General / Semi-Private Wards**: 1:6 to 1:8."
+POL-06,SOP-SEC-006,"HospitalOS RBAC, Human-in-the-Loop & Audit Governance",Security & Governance,Hospital-Wide,v1.5,2026-04-01,SUPER_ADMIN,"# HospitalOS RBAC, Human-in-the-Loop & Audit Governance
+
+## Role-Based Access Control (RBAC)
+- AI agents inherit the authenticated user's role strictly; privilege escalation is prohibited.
+- **Patients** can only access their own records (`SELF_ONLY`).
+- **Receptionists** cannot view clinical notes, diagnoses, or lab results.
+
+## Mandatory Human Approval
+AI agents may never directly execute high-impact mutations. The following require an approved `approval_requests` record:
+1. Purchase orders exceeding INR 50,000.
+2. ICU bed reallocations or mass appointment rescheduling.
+3. Staff overtime shift authorizations.
+4. RBAC permission changes.
+
+## Auditability
+Every agent invocation, tool call, permission decision (`ALLOWED`/`DENIED`/`APPROVAL_REQUIRED`), and latency is immutably logged in `audit_logs`."
+POL-07,SOP-INV-007,"Hospital Inventory, Cold Chain & Emergency Procurement SOP",Supply Chain,Inventory,v2.2,2026-02-15,INVENTORY_MANAGER,"# Hospital Inventory, Cold Chain & Emergency Procurement SOP
+
+## Stock Classification
+- **Critical A-Class Items**: Medical oxygen cylinders, Troponin-I cartridges, ventilator circuits, ICU IV cannulas. Maintain minimum 7-day buffer stock.
+- **Cold Chain Storage**: Vaccines, Insulin, and Erythropoietin must remain between 2°C and 8°C.
+
+## Procurement Workflow
+1. Inventory Agent detects `quantity_on_hand <= reorder_level`.
+2. Selects highest-reliability supplier (`reliability_score >= 4.5`) with shortest lead time.
+3. Creates `DRAFT` / `PENDING_APPROVAL` PO; orders above INR 50,000 route to Administrator approval."
+POL-08,SOP-DIS-008,Inpatient Discharge Clearance & Billing Settlement SOP,Operations,Hospital-Wide,v2.3,2026-01-25,ADMINISTRATOR,"# Inpatient Discharge Clearance & Billing Settlement SOP
+
+## Target Discharge Turnaround
+Total time from doctor's discharge order to bed release should not exceed **3 hours**.
+
+## 4-Step Clearance Checklist
+1. **Clinical**: Final `DISCHARGE_SUMMARY` signed and pending critical labs cleared.
+2. **Pharmacy**: Discharge medications dispensed and unused ward stock returned.
+3. **Billing / TPA**: Final itemized invoice generated; Dr. YSR Aarogyasri / PM-JAY / private TPA pre-auth finalized.
+4. **Housekeeping**: Bed sanitized and status flipped from `OCCUPIED` to `AVAILABLE`."
+POL-09,SOP-APT-009,Outpatient Appointment Scheduling & No-Show Management,Front Office,Reception,v1.8,2026-02-10,RECEPTIONIST,"# Outpatient Appointment Scheduling & No-Show Management
+
+## Booking Rules
+- Standard OPD slots are 15 or 20 minutes per `doctor_schedules`.
+- Automated SMS/WhatsApp reminders are triggered 24 hours and 2 hours prior to `slot_time`.
+
+## No-Show Mitigation
+- Patients not checked in 15 minutes past slot time are marked `NO_SHOW` and the slot may be offered to walk-in urgent patients.
+- Patients with 2+ no-shows in 90 days are flagged for tele-confirmation prior to future bookings."
+POL-10,SOP-INF-010,Infection Control & Biomedical Waste Segregation Policy,Quality & Safety,All Departments,v3.1,2026-01-05,NURSE,"# Infection Control & Biomedical Waste Segregation Policy
+
+## Color-Coded Waste Bins (CPCB India Guidelines)
+- **Yellow**: Infectious anatomical waste, soiled dressings, expired medicines.
+- **Red**: Contaminated recyclable plastics (IV tubing, syringes without needles, catheters).
+- **White (Translucent Puncture-Proof)**: Sharps, needles, scalpel blades.
+- **Blue**: Broken glassware and metallic implants.
+
+## Hand Hygiene
+Strict adherence to WHO 5 Moments of Hand Hygiene is audited monthly across all ICUs and surgical wards."
+POL-11,SOP-DEN-011,Dengue & Acute Febrile Illness Clinical Management Guideline,Clinical Protocol,General Medicine & Emergency,v2.0,2026-05-01,DOCTOR,"# Dengue & Acute Febrile Illness Clinical Management Guideline
+
+## Warning Signs Requiring Inpatient Admission
+- Platelet count < 50,000/uL or rapid downward trend.
+- Persistent vomiting, severe abdominal pain, mucosal bleeding, or rising hematocrit.
+
+## Standard Orders
+- Order `CBC + Platelet Count`, `Dengue NS1 Antigen`, and `LFT (ALT/AST)`.
+- Avoid NSAIDs (Diclofenac/Aspirin); use Paracetamol for fever control and isotonic IV fluids (NS/RL) per hydration protocol."
+POL-12,SOP-ACS-012,Acute Coronary Syndrome (STEMI/NSTEMI) Code Heart Protocol,Clinical Protocol,Cardiology & Emergency,v2.6,2026-01-12,DOCTOR,"# Acute Coronary Syndrome (Code Heart) Protocol
+
+## Time Targets
+- **Door-to-ECG**: <= 10 minutes.
+- **STAT High-Sensitivity Troponin-I**: <= 45 minutes.
+- **Door-to-Balloon (Primary PCI)**: <= 90 minutes for STEMI.
+
+## Immediate Loading Therapy
+Check allergy profile first; administer Aspirin + P2Y12 inhibitor (Clopidogrel) and anticoagulation (Enoxaparin) per cardiologist order."
+POL-13,SOP-STR-013,Acute Stroke Code Brain Evaluation Protocol,Clinical Protocol,Neurology & Emergency,v2.1,2026-02-05,DOCTOR,"# Acute Stroke (Code Brain) Evaluation Protocol
+
+## Golden Window
+- Perform urgent non-contrast CT / Brain MRI within **25 minutes** of arrival to rule out hemorrhage.
+- Check `Random Blood Glucose`, `CBC`, and `PT/INR` STAT.
+- Assess eligibility for IV thrombolysis within 4.5 hours of symptom onset."
+POL-14,SOP-INS-014,"Cashless Insurance, PM-JAY & Aarogyasri Claims Desk SOP",Billing & TPA,Administration,v2.0,2026-03-15,ADMINISTRATOR,"# Cashless Insurance, PM-JAY & Aarogyasri Claims Desk SOP
+
+## Pre-Authorization
+- Verify `abha_id`, `insurance_provider`, and `insurance_policy_no` at admission.
+- Submit cashless pre-auth within 6 hours for emergency admissions and 48 hours prior for elective surgeries.
+- Track `INSURANCE_CLAIMED` invoices daily to keep claim settlement cycle under 14 days."
+POL-15,SOP-DAT-015,Synthetic Data Usage & Clinical AI Safety Disclaimer,AI Governance,Hospital-Wide,v1.0,2026-08-24,SUPER_ADMIN,"# Synthetic Data Usage & Clinical AI Safety Disclaimer
+
+## Scope
+MedOrchestrix AI / HospitalOS operates as a **decision-support and workflow orchestration layer**.
+- It does **not** make autonomous clinical diagnoses or prescribe medications without physician authorization.
+- All records in this development database (`is_synthetic = TRUE`, `SYN-` identifiers) are fictional and must never be used to train or validate unreviewed clinical diagnostic models."

@@ -1,0 +1,16 @@
+supplier_id,supplier_name,gstin,category,city,state,contact_person,phone,avg_lead_time_days,reliability_score
+SUP-01,Hetero Healthcare Distributors,37AABCH1234F1Z5,PHARMA,Hyderabad,Telangana,Mounika Sen,+91-8917021405,3,4.75
+SUP-02,Apollo MedSupply Andhra,37AADCA5678K1Z2,PHARMA,Vijayawada,Andhra Pradesh,Raghav Babu,+91-9487256555,2,4.85
+SUP-03,Dr. Reddy's Institutional Supply,36AAACD9012M1Z9,PHARMA,Hyderabad,Telangana,Diya Das,+91-8710260000,4,4.90
+SUP-04,Cipla Hospital Division,27AAACC3456N1Z1,PHARMA,Mumbai,Maharashtra,Lakshmi Shaik,+91-9640112535,5,4.70
+SUP-05,Sun Pharma Direct Care,24AAACS7890P1Z4,PHARMA,Ahmedabad,Gujarat,Farhan Joshi,+91-7926160895,5,4.65
+SUP-06,Sri Sai Surgical & Consumables,37BBNPS2345Q1Z8,SURGICAL_CONSUMABLES,Guntur,Andhra Pradesh,Pavani Subramanian,+91-7912449768,2,4.40
+SUP-07,MedLine India Sterile Supplies,29AACCM6789R1Z3,SURGICAL_CONSUMABLES,Bengaluru,Karnataka,Amit Kaur,+91-8736054268,4,4.60
+SUP-08,Hindustan Syringes & Medical,06AAACH4321S1Z7,SURGICAL_CONSUMABLES,Faridabad,Haryana,Prasad Patel,+91-8911310807,6,4.55
+SUP-09,Trivitron Diagnostics Reagents,33AAACT8765T1Z2,LAB_REAGENTS,Chennai,Tamil Nadu,Nikhil Nair,+91-9624150695,3,4.70
+SUP-10,Roche Diagnostics India,27AAACR5432U1Z6,LAB_REAGENTS,Mumbai,Maharashtra,Pooja Agarwal,+91-8639534096,4,4.88
+SUP-11,Transasia Bio-Medicals,27AAACT1122V1Z9,LAB_REAGENTS,Mumbai,Maharashtra,Abhinav Thomas,+91-9313870620,4,4.50
+SUP-12,Inox Air Medical Oxygen AP,37AAACI3344W1Z1,MEDICAL_EQUIPMENT,Visakhapatnam,Andhra Pradesh,Neha Shaik,+91-7079103333,2,4.80
+SUP-13,BPL Medical Technologies,29AAACB5566X1Z5,MEDICAL_EQUIPMENT,Bengaluru,Karnataka,Tejaswi Syed,+91-9992737619,7,4.45
+SUP-14,Deccan Hospital Disposables,36AAACD7788Y1Z3,SURGICAL_CONSUMABLES,Hyderabad,Telangana,Ramya Mukherjee,+91-8885979712,3,4.30
+SUP-15,Coastal BioLabs & Kits,37AAACC9900Z1Z8,LAB_REAGENTS,Guntur,Andhra Pradesh,Subba Bose,+91-9796187086,2,4.62

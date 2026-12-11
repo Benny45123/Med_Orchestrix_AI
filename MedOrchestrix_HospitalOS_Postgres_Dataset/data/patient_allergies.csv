@@ -1,0 +1,1012 @@
+allergy_id,patient_id,allergen_name,allergen_type,severity,reaction_notes,recorded_date
+ALG-0001,PAT-02432,Shellfish / Prawns,FOOD,SEVERE,Urticaria and abdominal cramps,2024-10-11
+ALG-0002,PAT-00171,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2025-03-19
+ALG-0003,PAT-02888,Latex,ENVIRONMENTAL,SEVERE,Contact dermatitis,2026-01-29
+ALG-0004,PAT-00782,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2026-03-08
+ALG-0005,PAT-01334,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2026-08-20
+ALG-0006,PAT-00625,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2025-09-23
+ALG-0007,PAT-00339,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2025-06-25
+ALG-0008,PAT-02843,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2026-10-14
+ALG-0009,PAT-02321,Egg Protein,FOOD,MODERATE,Mild skin rash,2026-01-11
+ALG-0010,PAT-01588,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2026-02-06
+ALG-0011,PAT-00075,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2026-11-17
+ALG-0012,PAT-02427,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2025-07-29
+ALG-0013,PAT-00511,Aspirin / NSAIDs,DRUG,SEVERE,Bronchospasm and gastric irritation,2024-12-27
+ALG-0014,PAT-00111,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2026-03-16
+ALG-0015,PAT-00566,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-10-06
+ALG-0016,PAT-01867,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2026-03-03
+ALG-0017,PAT-01731,Egg Protein,FOOD,MODERATE,Mild skin rash,2026-06-02
+ALG-0018,PAT-01115,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2024-11-20
+ALG-0019,PAT-02037,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2026-11-05
+ALG-0020,PAT-00292,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2024-12-07
+ALG-0021,PAT-01264,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2026-04-03
+ALG-0022,PAT-00768,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2024-10-23
+ALG-0023,PAT-00768,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2025-08-25
+ALG-0024,PAT-01029,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2026-06-03
+ALG-0025,PAT-02768,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2025-05-18
+ALG-0026,PAT-02672,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2024-10-05
+ALG-0027,PAT-00934,Sulfa Drugs (Sulfamethoxazole),DRUG,SEVERE,Skin rash and facial swelling,2026-06-21
+ALG-0028,PAT-00690,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2024-08-30
+ALG-0029,PAT-00331,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2024-10-12
+ALG-0030,PAT-00413,Egg Protein,FOOD,MODERATE,Mild skin rash,2025-01-10
+ALG-0031,PAT-00413,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2024-06-27
+ALG-0032,PAT-00305,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2025-12-17
+ALG-0033,PAT-00305,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2026-04-04
+ALG-0034,PAT-02591,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2024-07-19
+ALG-0035,PAT-02380,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2025-03-29
+ALG-0036,PAT-00202,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-01-20
+ALG-0037,PAT-00536,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2025-12-13
+ALG-0038,PAT-00536,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2026-05-31
+ALG-0039,PAT-01790,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2025-07-15
+ALG-0040,PAT-02655,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2026-03-31
+ALG-0041,PAT-01707,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2024-06-25
+ALG-0042,PAT-02760,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2024-08-26
+ALG-0043,PAT-00548,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2026-09-24
+ALG-0044,PAT-00961,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2026-08-21
+ALG-0045,PAT-01987,Egg Protein,FOOD,MILD,Mild skin rash,2026-04-13
+ALG-0046,PAT-01844,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2024-12-23
+ALG-0047,PAT-00788,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-09-15
+ALG-0048,PAT-02970,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2026-04-28
+ALG-0049,PAT-02262,Egg Protein,FOOD,MILD,Mild skin rash,2026-05-04
+ALG-0050,PAT-00447,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2026-08-03
+ALG-0051,PAT-00898,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2025-02-14
+ALG-0052,PAT-01022,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2026-09-02
+ALG-0053,PAT-00031,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2024-12-09
+ALG-0054,PAT-02508,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2026-01-27
+ALG-0055,PAT-02201,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2025-02-15
+ALG-0056,PAT-00997,Aspirin / NSAIDs,DRUG,SEVERE,Bronchospasm and gastric irritation,2024-12-28
+ALG-0057,PAT-00401,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2026-01-07
+ALG-0058,PAT-01078,Egg Protein,FOOD,MILD,Mild skin rash,2025-03-14
+ALG-0059,PAT-01516,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2025-10-11
+ALG-0060,PAT-00666,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2025-05-18
+ALG-0061,PAT-01024,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2026-08-01
+ALG-0062,PAT-02011,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2025-01-01
+ALG-0063,PAT-02188,Penicillin / Amoxicillin,DRUG,SEVERE,Maculopapular rash and urticaria,2026-02-09
+ALG-0064,PAT-00054,Cephalosporins,DRUG,SEVERE,Pruritus and mild angioedema,2024-09-17
+ALG-0065,PAT-00850,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2026-10-21
+ALG-0066,PAT-01265,Contrast Dye (Iodinated),DRUG,SEVERE,"Flushing, nausea, and hypotension",2025-07-04
+ALG-0067,PAT-01581,Peanuts / Tree Nuts,FOOD,SEVERE,Hives and throat tightness,2026-11-17
+ALG-0068,PAT-00889,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2025-02-20
+ALG-0069,PAT-00804,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2025-04-26
+ALG-0070,PAT-00741,Sulfa Drugs (Sulfamethoxazole),DRUG,SEVERE,Skin rash and facial swelling,2025-01-09
+ALG-0071,PAT-02110,Dust Mites / Pollen,ENVIRONMENTAL,SEVERE,Allergic rhinitis and wheezing,2025-02-26
+ALG-0072,PAT-01815,Dust Mites / Pollen,ENVIRONMENTAL,SEVERE,Allergic rhinitis and wheezing,2026-06-13
+ALG-0073,PAT-01083,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2026-05-24
+ALG-0074,PAT-02594,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2026-02-13
+ALG-0075,PAT-02594,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-07-21
+ALG-0076,PAT-00629,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2025-09-14
+ALG-0077,PAT-01493,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-02-25
+ALG-0078,PAT-01708,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2025-10-09
+ALG-0079,PAT-01708,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2026-11-27
+ALG-0080,PAT-01311,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2026-07-19
+ALG-0081,PAT-01311,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2024-09-29
+ALG-0082,PAT-01653,Shellfish / Prawns,FOOD,SEVERE,Urticaria and abdominal cramps,2024-08-22
+ALG-0083,PAT-02263,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2025-02-13
+ALG-0084,PAT-01609,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2025-11-02
+ALG-0085,PAT-01609,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2024-07-07
+ALG-0086,PAT-01696,Egg Protein,FOOD,MILD,Mild skin rash,2025-05-27
+ALG-0087,PAT-02177,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2025-12-03
+ALG-0088,PAT-00140,Sulfa Drugs (Sulfamethoxazole),DRUG,SEVERE,Skin rash and facial swelling,2024-11-05
+ALG-0089,PAT-02697,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2025-04-13
+ALG-0090,PAT-01367,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-09-29
+ALG-0091,PAT-01367,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2026-05-27
+ALG-0092,PAT-02269,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2024-12-04
+ALG-0093,PAT-02269,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2026-01-21
+ALG-0094,PAT-00167,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2025-11-07
+ALG-0095,PAT-00129,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2025-03-06
+ALG-0096,PAT-00204,Aspirin / NSAIDs,DRUG,SEVERE,Bronchospasm and gastric irritation,2025-08-26
+ALG-0097,PAT-00204,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2026-10-15
+ALG-0098,PAT-01476,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2026-10-18
+ALG-0099,PAT-01476,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2026-11-16
+ALG-0100,PAT-02279,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2024-10-26
+ALG-0101,PAT-02359,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2026-07-14
+ALG-0102,PAT-02359,Egg Protein,FOOD,MODERATE,Mild skin rash,2026-11-06
+ALG-0103,PAT-02694,Aspirin / NSAIDs,DRUG,SEVERE,Bronchospasm and gastric irritation,2025-03-01
+ALG-0104,PAT-02694,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2025-11-25
+ALG-0105,PAT-01433,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2024-08-13
+ALG-0106,PAT-02866,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2026-06-27
+ALG-0107,PAT-00882,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2026-05-14
+ALG-0108,PAT-00882,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2026-05-06
+ALG-0109,PAT-02231,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-04-16
+ALG-0110,PAT-00475,Egg Protein,FOOD,MODERATE,Mild skin rash,2026-09-23
+ALG-0111,PAT-01342,Sulfa Drugs (Sulfamethoxazole),DRUG,SEVERE,Skin rash and facial swelling,2025-02-28
+ALG-0112,PAT-01922,Egg Protein,FOOD,MODERATE,Mild skin rash,2024-10-11
+ALG-0113,PAT-01526,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2025-01-23
+ALG-0114,PAT-00218,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-08-09
+ALG-0115,PAT-00380,Peanuts / Tree Nuts,FOOD,SEVERE,Hives and throat tightness,2024-08-12
+ALG-0116,PAT-01287,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2025-05-16
+ALG-0117,PAT-01105,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2024-10-04
+ALG-0118,PAT-00905,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2026-01-24
+ALG-0119,PAT-02805,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2025-11-11
+ALG-0120,PAT-02227,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-10-15
+ALG-0121,PAT-02820,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2026-09-26
+ALG-0122,PAT-01365,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2024-08-25
+ALG-0123,PAT-01860,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2024-12-12
+ALG-0124,PAT-02214,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2025-04-06
+ALG-0125,PAT-00437,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2024-10-15
+ALG-0126,PAT-02294,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-02-07
+ALG-0127,PAT-02604,Sulfa Drugs (Sulfamethoxazole),DRUG,SEVERE,Skin rash and facial swelling,2026-09-06
+ALG-0128,PAT-00203,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-09-15
+ALG-0129,PAT-01970,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2026-03-21
+ALG-0130,PAT-02893,Penicillin / Amoxicillin,DRUG,SEVERE,Maculopapular rash and urticaria,2025-08-23
+ALG-0131,PAT-02893,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2026-02-18
+ALG-0132,PAT-02544,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2026-02-15
+ALG-0133,PAT-01122,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2024-08-08
+ALG-0134,PAT-02537,Aspirin / NSAIDs,DRUG,SEVERE,Bronchospasm and gastric irritation,2026-11-25
+ALG-0135,PAT-02537,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2025-06-17
+ALG-0136,PAT-02891,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2026-08-09
+ALG-0137,PAT-01156,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2025-11-10
+ALG-0138,PAT-02173,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2026-02-25
+ALG-0139,PAT-02129,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2024-06-30
+ALG-0140,PAT-02129,Egg Protein,FOOD,MILD,Mild skin rash,2025-01-30
+ALG-0141,PAT-00469,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2025-07-01
+ALG-0142,PAT-01424,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2024-11-08
+ALG-0143,PAT-02744,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2026-03-28
+ALG-0144,PAT-02600,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2024-07-11
+ALG-0145,PAT-00468,Egg Protein,FOOD,MILD,Mild skin rash,2024-11-26
+ALG-0146,PAT-01209,Latex,ENVIRONMENTAL,SEVERE,Contact dermatitis,2024-09-07
+ALG-0147,PAT-01111,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2024-09-01
+ALG-0148,PAT-01752,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2026-09-17
+ALG-0149,PAT-01665,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2024-09-28
+ALG-0150,PAT-01665,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2025-09-13
+ALG-0151,PAT-02901,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2025-07-29
+ALG-0152,PAT-02444,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2025-03-07
+ALG-0153,PAT-02695,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2026-06-02
+ALG-0154,PAT-02433,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2024-07-05
+ALG-0155,PAT-02433,Latex,ENVIRONMENTAL,SEVERE,Contact dermatitis,2025-01-10
+ALG-0156,PAT-01398,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2025-06-11
+ALG-0157,PAT-01398,Egg Protein,FOOD,MILD,Mild skin rash,2026-07-31
+ALG-0158,PAT-01035,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2026-10-16
+ALG-0159,PAT-01035,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2024-10-08
+ALG-0160,PAT-00453,Cephalosporins,DRUG,SEVERE,Pruritus and mild angioedema,2025-02-20
+ALG-0161,PAT-01861,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2025-06-27
+ALG-0162,PAT-00382,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2026-10-13
+ALG-0163,PAT-00146,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2025-12-22
+ALG-0164,PAT-00016,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2024-08-17
+ALG-0165,PAT-01666,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2026-08-26
+ALG-0166,PAT-01489,Egg Protein,FOOD,MILD,Mild skin rash,2025-06-08
+ALG-0167,PAT-01700,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2025-08-09
+ALG-0168,PAT-01700,Egg Protein,FOOD,MODERATE,Mild skin rash,2024-12-29
+ALG-0169,PAT-00580,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2024-07-10
+ALG-0170,PAT-01621,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2025-07-09
+ALG-0171,PAT-01602,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2025-12-10
+ALG-0172,PAT-01754,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2026-11-30
+ALG-0173,PAT-01754,Contrast Dye (Iodinated),DRUG,SEVERE,"Flushing, nausea, and hypotension",2025-05-12
+ALG-0174,PAT-02197,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-08-27
+ALG-0175,PAT-02267,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2024-07-26
+ALG-0176,PAT-01483,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2024-07-08
+ALG-0177,PAT-01190,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2026-11-10
+ALG-0178,PAT-01285,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-04-30
+ALG-0179,PAT-02733,Egg Protein,FOOD,MILD,Mild skin rash,2024-09-07
+ALG-0180,PAT-01363,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2025-04-17
+ALG-0181,PAT-00963,Penicillin / Amoxicillin,DRUG,SEVERE,Maculopapular rash and urticaria,2025-04-06
+ALG-0182,PAT-00963,Egg Protein,FOOD,MODERATE,Mild skin rash,2025-06-11
+ALG-0183,PAT-02597,Egg Protein,FOOD,MILD,Mild skin rash,2026-02-21
+ALG-0184,PAT-02806,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2025-03-08
+ALG-0185,PAT-01635,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2026-10-18
+ALG-0186,PAT-00901,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2024-07-05
+ALG-0187,PAT-02039,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2024-12-12
+ALG-0188,PAT-02033,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2026-03-02
+ALG-0189,PAT-02033,Egg Protein,FOOD,SEVERE,Mild skin rash,2026-01-17
+ALG-0190,PAT-01744,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2026-07-16
+ALG-0191,PAT-01776,Penicillin / Amoxicillin,DRUG,SEVERE,Maculopapular rash and urticaria,2025-06-15
+ALG-0192,PAT-01477,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2025-06-14
+ALG-0193,PAT-02476,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2025-10-29
+ALG-0194,PAT-02476,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2025-03-23
+ALG-0195,PAT-02543,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2026-03-14
+ALG-0196,PAT-01443,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2024-07-13
+ALG-0197,PAT-02533,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2024-09-13
+ALG-0198,PAT-02533,Egg Protein,FOOD,MILD,Mild skin rash,2025-04-26
+ALG-0199,PAT-02456,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2025-10-14
+ALG-0200,PAT-00187,Egg Protein,FOOD,MILD,Mild skin rash,2026-11-24
+ALG-0201,PAT-00691,Contrast Dye (Iodinated),DRUG,SEVERE,"Flushing, nausea, and hypotension",2025-07-31
+ALG-0202,PAT-00691,Egg Protein,FOOD,MODERATE,Mild skin rash,2026-06-23
+ALG-0203,PAT-02715,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2026-10-05
+ALG-0204,PAT-02715,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2025-10-28
+ALG-0205,PAT-00937,Shellfish / Prawns,FOOD,SEVERE,Urticaria and abdominal cramps,2026-03-28
+ALG-0206,PAT-01129,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-05-22
+ALG-0207,PAT-01154,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2024-07-22
+ALG-0208,PAT-00544,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2024-10-24
+ALG-0209,PAT-00955,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2024-09-25
+ALG-0210,PAT-02299,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2024-08-30
+ALG-0211,PAT-02299,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2025-10-01
+ALG-0212,PAT-00419,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2024-12-22
+ALG-0213,PAT-01753,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2025-10-28
+ALG-0214,PAT-00742,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2024-10-01
+ALG-0215,PAT-00756,Sulfa Drugs (Sulfamethoxazole),DRUG,SEVERE,Skin rash and facial swelling,2024-08-12
+ALG-0216,PAT-01562,Penicillin / Amoxicillin,DRUG,SEVERE,Maculopapular rash and urticaria,2026-11-13
+ALG-0217,PAT-01758,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2025-02-28
+ALG-0218,PAT-01104,Egg Protein,FOOD,MILD,Mild skin rash,2025-11-20
+ALG-0219,PAT-02091,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2024-08-26
+ALG-0220,PAT-01269,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2024-11-23
+ALG-0221,PAT-02515,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2026-09-12
+ALG-0222,PAT-02515,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2024-12-03
+ALG-0223,PAT-02647,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2024-08-09
+ALG-0224,PAT-00442,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2025-06-01
+ALG-0225,PAT-02157,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2025-07-03
+ALG-0226,PAT-02965,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2026-05-20
+ALG-0227,PAT-01606,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2026-07-06
+ALG-0228,PAT-00397,Egg Protein,FOOD,SEVERE,Mild skin rash,2024-07-23
+ALG-0229,PAT-01279,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2024-08-07
+ALG-0230,PAT-01577,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2026-04-21
+ALG-0231,PAT-01577,Sulfa Drugs (Sulfamethoxazole),DRUG,SEVERE,Skin rash and facial swelling,2025-05-23
+ALG-0232,PAT-00657,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2026-11-17
+ALG-0233,PAT-02248,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2024-08-21
+ALG-0234,PAT-02117,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2024-11-08
+ALG-0235,PAT-02117,Shellfish / Prawns,FOOD,SEVERE,Urticaria and abdominal cramps,2025-01-28
+ALG-0236,PAT-00958,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2026-01-24
+ALG-0237,PAT-01655,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2024-11-08
+ALG-0238,PAT-00893,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2025-07-19
+ALG-0239,PAT-01373,Egg Protein,FOOD,MILD,Mild skin rash,2026-01-03
+ALG-0240,PAT-02202,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2025-08-16
+ALG-0241,PAT-00245,Egg Protein,FOOD,MILD,Mild skin rash,2025-10-27
+ALG-0242,PAT-02701,Egg Protein,FOOD,SEVERE,Mild skin rash,2024-09-26
+ALG-0243,PAT-01533,Egg Protein,FOOD,SEVERE,Mild skin rash,2025-06-21
+ALG-0244,PAT-00847,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-03-03
+ALG-0245,PAT-00823,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-07-18
+ALG-0246,PAT-00356,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2024-12-14
+ALG-0247,PAT-02920,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2025-08-02
+ALG-0248,PAT-01478,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2025-03-29
+ALG-0249,PAT-01478,Egg Protein,FOOD,MILD,Mild skin rash,2025-01-03
+ALG-0250,PAT-00337,Contrast Dye (Iodinated),DRUG,SEVERE,"Flushing, nausea, and hypotension",2024-09-15
+ALG-0251,PAT-02581,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2025-11-30
+ALG-0252,PAT-00818,Shellfish / Prawns,FOOD,SEVERE,Urticaria and abdominal cramps,2025-05-23
+ALG-0253,PAT-00818,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2025-01-13
+ALG-0254,PAT-00317,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2026-03-12
+ALG-0255,PAT-02776,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2024-10-22
+ALG-0256,PAT-00807,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2025-06-03
+ALG-0257,PAT-00807,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2025-08-05
+ALG-0258,PAT-01416,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2025-09-17
+ALG-0259,PAT-01766,Contrast Dye (Iodinated),DRUG,SEVERE,"Flushing, nausea, and hypotension",2025-06-02
+ALG-0260,PAT-00466,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2024-08-13
+ALG-0261,PAT-00448,Peanuts / Tree Nuts,FOOD,SEVERE,Hives and throat tightness,2024-11-29
+ALG-0262,PAT-00448,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-11-06
+ALG-0263,PAT-01820,Egg Protein,FOOD,MILD,Mild skin rash,2025-04-20
+ALG-0264,PAT-00020,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2026-02-19
+ALG-0265,PAT-00672,Sulfa Drugs (Sulfamethoxazole),DRUG,SEVERE,Skin rash and facial swelling,2026-11-09
+ALG-0266,PAT-00672,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2026-02-21
+ALG-0267,PAT-01988,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2024-10-27
+ALG-0268,PAT-01988,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-01-21
+ALG-0269,PAT-02076,Sulfa Drugs (Sulfamethoxazole),DRUG,SEVERE,Skin rash and facial swelling,2026-01-17
+ALG-0270,PAT-01186,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2025-08-02
+ALG-0271,PAT-01945,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2024-07-24
+ALG-0272,PAT-00769,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-01-21
+ALG-0273,PAT-01217,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2025-07-06
+ALG-0274,PAT-01257,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2026-01-09
+ALG-0275,PAT-01869,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-07-07
+ALG-0276,PAT-02367,Cephalosporins,DRUG,SEVERE,Pruritus and mild angioedema,2026-06-02
+ALG-0277,PAT-00785,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2025-03-26
+ALG-0278,PAT-00785,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2025-09-29
+ALG-0279,PAT-01826,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2025-01-19
+ALG-0280,PAT-00700,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2026-11-28
+ALG-0281,PAT-00720,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2024-11-23
+ALG-0282,PAT-00929,Shellfish / Prawns,FOOD,SEVERE,Urticaria and abdominal cramps,2024-08-10
+ALG-0283,PAT-02542,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2026-09-23
+ALG-0284,PAT-02542,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2025-03-30
+ALG-0285,PAT-00452,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2026-10-22
+ALG-0286,PAT-01977,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2026-06-18
+ALG-0287,PAT-01558,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2026-10-04
+ALG-0288,PAT-00312,Egg Protein,FOOD,MILD,Mild skin rash,2026-11-05
+ALG-0289,PAT-00312,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2024-10-16
+ALG-0290,PAT-02500,Egg Protein,FOOD,MILD,Mild skin rash,2026-11-07
+ALG-0291,PAT-02500,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2024-10-09
+ALG-0292,PAT-01669,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-09-21
+ALG-0293,PAT-02284,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2025-11-13
+ALG-0294,PAT-02284,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2026-06-24
+ALG-0295,PAT-00658,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2026-05-24
+ALG-0296,PAT-00697,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2025-05-27
+ALG-0297,PAT-01419,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2024-12-14
+ALG-0298,PAT-02140,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2026-08-03
+ALG-0299,PAT-02238,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2024-12-12
+ALG-0300,PAT-02865,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2025-01-13
+ALG-0301,PAT-02730,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2025-03-19
+ALG-0302,PAT-02730,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2024-09-28
+ALG-0303,PAT-02141,Peanuts / Tree Nuts,FOOD,SEVERE,Hives and throat tightness,2025-07-26
+ALG-0304,PAT-01120,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2026-02-27
+ALG-0305,PAT-01120,Peanuts / Tree Nuts,FOOD,SEVERE,Hives and throat tightness,2025-10-30
+ALG-0306,PAT-02710,Latex,ENVIRONMENTAL,SEVERE,Contact dermatitis,2026-02-21
+ALG-0307,PAT-02710,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2024-10-12
+ALG-0308,PAT-00808,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-02-04
+ALG-0309,PAT-00493,Egg Protein,FOOD,SEVERE,Mild skin rash,2024-11-16
+ALG-0310,PAT-00493,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2025-07-21
+ALG-0311,PAT-00883,Peanuts / Tree Nuts,FOOD,SEVERE,Hives and throat tightness,2026-02-12
+ALG-0312,PAT-02875,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2025-01-08
+ALG-0313,PAT-02900,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2024-08-12
+ALG-0314,PAT-02030,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2025-04-15
+ALG-0315,PAT-01247,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2026-03-29
+ALG-0316,PAT-00062,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2024-07-17
+ALG-0317,PAT-02162,Shellfish / Prawns,FOOD,SEVERE,Urticaria and abdominal cramps,2026-08-30
+ALG-0318,PAT-01833,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-06-16
+ALG-0319,PAT-01260,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2026-09-04
+ALG-0320,PAT-01831,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2026-03-30
+ALG-0321,PAT-02884,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2025-05-07
+ALG-0322,PAT-00114,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2025-10-10
+ALG-0323,PAT-00114,Egg Protein,FOOD,MODERATE,Mild skin rash,2025-04-12
+ALG-0324,PAT-01850,Sulfa Drugs (Sulfamethoxazole),DRUG,SEVERE,Skin rash and facial swelling,2026-11-13
+ALG-0325,PAT-00800,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2024-07-11
+ALG-0326,PAT-02499,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2025-04-28
+ALG-0327,PAT-01953,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2025-07-02
+ALG-0328,PAT-01953,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2025-01-15
+ALG-0329,PAT-00621,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2026-06-06
+ALG-0330,PAT-02354,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2024-07-23
+ALG-0331,PAT-02354,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2025-06-02
+ALG-0332,PAT-02575,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2026-09-21
+ALG-0333,PAT-02575,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2026-03-08
+ALG-0334,PAT-01720,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2024-11-23
+ALG-0335,PAT-00428,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2025-12-12
+ALG-0336,PAT-01996,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2026-09-19
+ALG-0337,PAT-01423,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2026-07-26
+ALG-0338,PAT-02753,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2025-07-24
+ALG-0339,PAT-01399,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2024-11-12
+ALG-0340,PAT-01800,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2024-09-16
+ALG-0341,PAT-02960,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-10-08
+ALG-0342,PAT-02416,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2024-09-03
+ALG-0343,PAT-02342,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2025-03-13
+ALG-0344,PAT-00228,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2024-08-19
+ALG-0345,PAT-02803,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2026-06-16
+ALG-0346,PAT-02988,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2026-07-18
+ALG-0347,PAT-02772,Dust Mites / Pollen,ENVIRONMENTAL,SEVERE,Allergic rhinitis and wheezing,2025-11-13
+ALG-0348,PAT-00995,Egg Protein,FOOD,MILD,Mild skin rash,2025-07-22
+ALG-0349,PAT-01185,Cephalosporins,DRUG,SEVERE,Pruritus and mild angioedema,2026-08-06
+ALG-0350,PAT-01076,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2024-08-18
+ALG-0351,PAT-00612,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2026-09-08
+ALG-0352,PAT-01347,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2026-10-01
+ALG-0353,PAT-00510,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2026-10-10
+ALG-0354,PAT-00354,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2024-12-29
+ALG-0355,PAT-02073,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2024-12-31
+ALG-0356,PAT-00154,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2026-04-24
+ALG-0357,PAT-02447,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-03-21
+ALG-0358,PAT-01296,Aspirin / NSAIDs,DRUG,SEVERE,Bronchospasm and gastric irritation,2024-12-08
+ALG-0359,PAT-01068,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2025-04-16
+ALG-0360,PAT-01068,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2026-03-08
+ALG-0361,PAT-01368,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2025-06-24
+ALG-0362,PAT-01283,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2025-03-27
+ALG-0363,PAT-00320,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2025-04-19
+ALG-0364,PAT-02397,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2024-10-17
+ALG-0365,PAT-02397,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2026-07-09
+ALG-0366,PAT-00517,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2025-03-01
+ALG-0367,PAT-02771,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-03-17
+ALG-0368,PAT-02719,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2025-03-12
+ALG-0369,PAT-01512,Egg Protein,FOOD,MILD,Mild skin rash,2025-10-19
+ALG-0370,PAT-00530,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2026-05-12
+ALG-0371,PAT-00530,Contrast Dye (Iodinated),DRUG,SEVERE,"Flushing, nausea, and hypotension",2024-08-18
+ALG-0372,PAT-02105,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2024-11-24
+ALG-0373,PAT-01770,Shellfish / Prawns,FOOD,SEVERE,Urticaria and abdominal cramps,2025-04-06
+ALG-0374,PAT-01770,Egg Protein,FOOD,MODERATE,Mild skin rash,2026-06-03
+ALG-0375,PAT-00971,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2026-03-28
+ALG-0376,PAT-00971,Egg Protein,FOOD,MILD,Mild skin rash,2024-11-16
+ALG-0377,PAT-01275,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2024-12-28
+ALG-0378,PAT-02242,Egg Protein,FOOD,MODERATE,Mild skin rash,2025-04-11
+ALG-0379,PAT-02242,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-04-30
+ALG-0380,PAT-02978,Egg Protein,FOOD,MILD,Mild skin rash,2026-09-11
+ALG-0381,PAT-02978,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-10-24
+ALG-0382,PAT-00025,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2026-08-25
+ALG-0383,PAT-00274,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2025-11-04
+ALG-0384,PAT-00274,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2026-10-30
+ALG-0385,PAT-01745,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2025-01-15
+ALG-0386,PAT-00357,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2026-11-30
+ALG-0387,PAT-02727,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2025-11-16
+ALG-0388,PAT-00197,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2026-05-05
+ALG-0389,PAT-02663,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2026-03-29
+ALG-0390,PAT-01560,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2026-02-11
+ALG-0391,PAT-01032,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2026-03-14
+ALG-0392,PAT-02486,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-02-18
+ALG-0393,PAT-02486,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2024-09-27
+ALG-0394,PAT-00481,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2026-04-08
+ALG-0395,PAT-02735,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2026-03-28
+ALG-0396,PAT-01254,Dust Mites / Pollen,ENVIRONMENTAL,SEVERE,Allergic rhinitis and wheezing,2025-07-27
+ALG-0397,PAT-01333,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2025-05-30
+ALG-0398,PAT-00870,Egg Protein,FOOD,MILD,Mild skin rash,2024-10-31
+ALG-0399,PAT-01006,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2025-03-14
+ALG-0400,PAT-02017,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2026-05-05
+ALG-0401,PAT-01432,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2026-09-11
+ALG-0402,PAT-00735,Latex,ENVIRONMENTAL,SEVERE,Contact dermatitis,2025-07-06
+ALG-0403,PAT-00083,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2026-06-12
+ALG-0404,PAT-00395,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2026-08-01
+ALG-0405,PAT-01473,Aspirin / NSAIDs,DRUG,SEVERE,Bronchospasm and gastric irritation,2024-10-06
+ALG-0406,PAT-02816,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2025-08-27
+ALG-0407,PAT-02511,Peanuts / Tree Nuts,FOOD,SEVERE,Hives and throat tightness,2024-12-11
+ALG-0408,PAT-02511,Egg Protein,FOOD,MODERATE,Mild skin rash,2024-11-25
+ALG-0409,PAT-00392,Aspirin / NSAIDs,DRUG,SEVERE,Bronchospasm and gastric irritation,2026-01-28
+ALG-0410,PAT-01131,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2024-08-08
+ALG-0411,PAT-01784,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2026-04-09
+ALG-0412,PAT-01784,Peanuts / Tree Nuts,FOOD,SEVERE,Hives and throat tightness,2025-11-14
+ALG-0413,PAT-02777,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2024-07-31
+ALG-0414,PAT-01555,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2026-07-21
+ALG-0415,PAT-01224,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2026-01-11
+ALG-0416,PAT-00314,Dust Mites / Pollen,ENVIRONMENTAL,SEVERE,Allergic rhinitis and wheezing,2025-04-25
+ALG-0417,PAT-01437,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2025-06-24
+ALG-0418,PAT-01437,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-08-22
+ALG-0419,PAT-01942,Egg Protein,FOOD,MILD,Mild skin rash,2024-07-07
+ALG-0420,PAT-02975,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2025-08-01
+ALG-0421,PAT-00770,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2024-12-20
+ALG-0422,PAT-01947,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2026-05-24
+ALG-0423,PAT-01743,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2025-10-29
+ALG-0424,PAT-02121,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2026-06-07
+ALG-0425,PAT-01107,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2024-07-10
+ALG-0426,PAT-00030,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-03-21
+ALG-0427,PAT-02536,Dust Mites / Pollen,ENVIRONMENTAL,SEVERE,Allergic rhinitis and wheezing,2024-09-27
+ALG-0428,PAT-00364,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2025-07-14
+ALG-0429,PAT-00826,Egg Protein,FOOD,MODERATE,Mild skin rash,2025-04-18
+ALG-0430,PAT-01095,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2025-01-01
+ALG-0431,PAT-00294,Egg Protein,FOOD,MODERATE,Mild skin rash,2025-01-22
+ALG-0432,PAT-02578,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-01-23
+ALG-0433,PAT-02013,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2026-05-22
+ALG-0434,PAT-02013,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2024-09-15
+ALG-0435,PAT-02707,Sulfa Drugs (Sulfamethoxazole),DRUG,SEVERE,Skin rash and facial swelling,2024-07-02
+ALG-0436,PAT-00282,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2024-12-29
+ALG-0437,PAT-00064,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2026-07-11
+ALG-0438,PAT-02534,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2026-07-20
+ALG-0439,PAT-00024,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2026-04-05
+ALG-0440,PAT-01995,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2024-10-08
+ALG-0441,PAT-00456,Egg Protein,FOOD,MODERATE,Mild skin rash,2026-02-06
+ALG-0442,PAT-02351,Sulfa Drugs (Sulfamethoxazole),DRUG,SEVERE,Skin rash and facial swelling,2026-08-04
+ALG-0443,PAT-01534,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2024-06-30
+ALG-0444,PAT-01534,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2026-03-07
+ALG-0445,PAT-01974,Latex,ENVIRONMENTAL,SEVERE,Contact dermatitis,2025-03-13
+ALG-0446,PAT-02895,Sulfa Drugs (Sulfamethoxazole),DRUG,SEVERE,Skin rash and facial swelling,2026-05-19
+ALG-0447,PAT-01226,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2026-10-03
+ALG-0448,PAT-01413,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2024-11-16
+ALG-0449,PAT-00417,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2024-09-25
+ALG-0450,PAT-01277,Peanuts / Tree Nuts,FOOD,SEVERE,Hives and throat tightness,2026-05-14
+ALG-0451,PAT-02388,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2025-12-10
+ALG-0452,PAT-01469,Contrast Dye (Iodinated),DRUG,SEVERE,"Flushing, nausea, and hypotension",2025-12-18
+ALG-0453,PAT-00405,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2025-08-14
+ALG-0454,PAT-01146,Penicillin / Amoxicillin,DRUG,SEVERE,Maculopapular rash and urticaria,2024-12-20
+ALG-0455,PAT-02386,Aspirin / NSAIDs,DRUG,SEVERE,Bronchospasm and gastric irritation,2026-02-23
+ALG-0456,PAT-01472,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2025-02-19
+ALG-0457,PAT-01472,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2025-09-16
+ALG-0458,PAT-01339,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2025-08-10
+ALG-0459,PAT-01339,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2025-02-19
+ALG-0460,PAT-02180,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2026-08-01
+ALG-0461,PAT-02180,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2024-11-30
+ALG-0462,PAT-00776,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2024-07-29
+ALG-0463,PAT-02223,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2025-09-03
+ALG-0464,PAT-01993,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2025-07-19
+ALG-0465,PAT-00872,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2026-03-30
+ALG-0466,PAT-01572,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2026-05-31
+ALG-0467,PAT-02249,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2026-04-17
+ALG-0468,PAT-00149,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2026-07-10
+ALG-0469,PAT-01913,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2026-10-17
+ALG-0470,PAT-01913,Egg Protein,FOOD,MILD,Mild skin rash,2026-02-22
+ALG-0471,PAT-00717,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2025-08-16
+ALG-0472,PAT-02437,Dust Mites / Pollen,ENVIRONMENTAL,SEVERE,Allergic rhinitis and wheezing,2025-09-10
+ALG-0473,PAT-01615,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2025-12-07
+ALG-0474,PAT-01747,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2025-11-06
+ALG-0475,PAT-02692,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2024-10-22
+ALG-0476,PAT-02120,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2026-05-04
+ALG-0477,PAT-02915,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-07-23
+ALG-0478,PAT-02915,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2025-04-08
+ALG-0479,PAT-02192,Dust Mites / Pollen,ENVIRONMENTAL,SEVERE,Allergic rhinitis and wheezing,2026-04-15
+ALG-0480,PAT-01054,Latex,ENVIRONMENTAL,SEVERE,Contact dermatitis,2025-12-11
+ALG-0481,PAT-00989,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-11-12
+ALG-0482,PAT-02132,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2025-12-20
+ALG-0483,PAT-02125,Sulfa Drugs (Sulfamethoxazole),DRUG,SEVERE,Skin rash and facial swelling,2026-04-28
+ALG-0484,PAT-00281,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2025-05-16
+ALG-0485,PAT-01568,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2025-01-19
+ALG-0486,PAT-02216,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-10-30
+ALG-0487,PAT-01274,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2025-01-17
+ALG-0488,PAT-02169,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2025-07-01
+ALG-0489,PAT-00574,Contrast Dye (Iodinated),DRUG,SEVERE,"Flushing, nausea, and hypotension",2025-05-18
+ALG-0490,PAT-01919,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-10-15
+ALG-0491,PAT-01919,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2026-01-05
+ALG-0492,PAT-00696,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2024-08-24
+ALG-0493,PAT-00801,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2025-07-21
+ALG-0494,PAT-00801,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2026-09-24
+ALG-0495,PAT-00096,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2026-10-17
+ALG-0496,PAT-02436,Egg Protein,FOOD,MODERATE,Mild skin rash,2026-05-27
+ALG-0497,PAT-02475,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2026-10-24
+ALG-0498,PAT-02916,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2025-02-06
+ALG-0499,PAT-02985,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2024-09-29
+ALG-0500,PAT-00072,Egg Protein,FOOD,MILD,Mild skin rash,2026-11-09
+ALG-0501,PAT-00072,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2025-07-02
+ALG-0502,PAT-02618,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2025-11-28
+ALG-0503,PAT-01578,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2024-11-07
+ALG-0504,PAT-02825,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2024-06-30
+ALG-0505,PAT-02825,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-11-14
+ALG-0506,PAT-01028,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2026-04-21
+ALG-0507,PAT-01028,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2024-08-25
+ALG-0508,PAT-01395,Egg Protein,FOOD,MODERATE,Mild skin rash,2026-04-17
+ALG-0509,PAT-00014,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2026-03-08
+ALG-0510,PAT-00014,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2026-07-17
+ALG-0511,PAT-00968,Egg Protein,FOOD,MILD,Mild skin rash,2025-04-18
+ALG-0512,PAT-00090,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2025-08-02
+ALG-0513,PAT-00029,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2026-04-22
+ALG-0514,PAT-01547,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2024-09-05
+ALG-0515,PAT-00011,Dust Mites / Pollen,ENVIRONMENTAL,SEVERE,Allergic rhinitis and wheezing,2025-01-17
+ALG-0516,PAT-01072,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2024-08-25
+ALG-0517,PAT-01465,Egg Protein,FOOD,MILD,Mild skin rash,2025-12-15
+ALG-0518,PAT-01465,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2026-03-30
+ALG-0519,PAT-02793,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2025-12-08
+ALG-0520,PAT-02754,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2025-11-19
+ALG-0521,PAT-02518,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2026-02-08
+ALG-0522,PAT-00195,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2025-12-10
+ALG-0523,PAT-02096,Contrast Dye (Iodinated),DRUG,SEVERE,"Flushing, nausea, and hypotension",2026-03-31
+ALG-0524,PAT-02096,Shellfish / Prawns,FOOD,SEVERE,Urticaria and abdominal cramps,2025-03-19
+ALG-0525,PAT-00343,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2026-06-17
+ALG-0526,PAT-00343,Peanuts / Tree Nuts,FOOD,SEVERE,Hives and throat tightness,2024-07-19
+ALG-0527,PAT-02103,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2026-02-09
+ALG-0528,PAT-02103,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2025-04-14
+ALG-0529,PAT-01964,Cephalosporins,DRUG,SEVERE,Pruritus and mild angioedema,2025-07-06
+ALG-0530,PAT-01964,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-05-10
+ALG-0531,PAT-00946,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2025-07-17
+ALG-0532,PAT-00865,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2026-04-14
+ALG-0533,PAT-00217,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-07-16
+ALG-0534,PAT-00117,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2026-01-08
+ALG-0535,PAT-00117,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2026-03-09
+ALG-0536,PAT-00727,Egg Protein,FOOD,MILD,Mild skin rash,2026-02-26
+ALG-0537,PAT-02020,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2026-09-29
+ALG-0538,PAT-02565,Penicillin / Amoxicillin,DRUG,SEVERE,Maculopapular rash and urticaria,2026-08-31
+ALG-0539,PAT-00980,Penicillin / Amoxicillin,DRUG,SEVERE,Maculopapular rash and urticaria,2024-12-28
+ALG-0540,PAT-00569,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2025-05-20
+ALG-0541,PAT-01872,Contrast Dye (Iodinated),DRUG,SEVERE,"Flushing, nausea, and hypotension",2026-09-11
+ALG-0542,PAT-00751,Cephalosporins,DRUG,SEVERE,Pruritus and mild angioedema,2024-10-03
+ALG-0543,PAT-00682,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-01-24
+ALG-0544,PAT-02791,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2025-08-11
+ALG-0545,PAT-02838,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2026-03-21
+ALG-0546,PAT-00910,Dust Mites / Pollen,ENVIRONMENTAL,SEVERE,Allergic rhinitis and wheezing,2026-01-05
+ALG-0547,PAT-01748,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2024-11-02
+ALG-0548,PAT-02512,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2026-08-22
+ALG-0549,PAT-02512,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2024-12-27
+ALG-0550,PAT-01328,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2025-10-21
+ALG-0551,PAT-00243,Egg Protein,FOOD,MILD,Mild skin rash,2026-10-17
+ALG-0552,PAT-00243,Peanuts / Tree Nuts,FOOD,SEVERE,Hives and throat tightness,2025-02-25
+ALG-0553,PAT-01073,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2024-11-02
+ALG-0554,PAT-01073,Contrast Dye (Iodinated),DRUG,SEVERE,"Flushing, nausea, and hypotension",2026-08-02
+ALG-0555,PAT-00851,Egg Protein,FOOD,MODERATE,Mild skin rash,2024-06-28
+ALG-0556,PAT-00599,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2025-06-15
+ALG-0557,PAT-02938,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2025-04-30
+ALG-0558,PAT-02938,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2025-02-19
+ALG-0559,PAT-00184,Egg Protein,FOOD,MILD,Mild skin rash,2026-09-20
+ALG-0560,PAT-01360,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2025-03-10
+ALG-0561,PAT-02691,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2025-04-23
+ALG-0562,PAT-02674,Aspirin / NSAIDs,DRUG,SEVERE,Bronchospasm and gastric irritation,2025-01-10
+ALG-0563,PAT-02674,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2024-07-26
+ALG-0564,PAT-01067,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2025-11-11
+ALG-0565,PAT-01902,Contrast Dye (Iodinated),DRUG,SEVERE,"Flushing, nausea, and hypotension",2024-11-11
+ALG-0566,PAT-02799,Egg Protein,FOOD,MILD,Mild skin rash,2025-01-21
+ALG-0567,PAT-01461,Egg Protein,FOOD,MODERATE,Mild skin rash,2025-07-26
+ALG-0568,PAT-01461,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2025-01-19
+ALG-0569,PAT-00864,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2025-08-15
+ALG-0570,PAT-01341,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2026-05-19
+ALG-0571,PAT-00577,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2026-04-05
+ALG-0572,PAT-00673,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2024-10-02
+ALG-0573,PAT-00673,Egg Protein,FOOD,MILD,Mild skin rash,2026-08-28
+ALG-0574,PAT-01714,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2025-07-07
+ALG-0575,PAT-01714,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2025-12-21
+ALG-0576,PAT-01500,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2024-08-15
+ALG-0577,PAT-01066,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2025-10-15
+ALG-0578,PAT-02712,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2025-08-18
+ALG-0579,PAT-00844,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2026-04-22
+ALG-0580,PAT-00844,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-12-26
+ALG-0581,PAT-00215,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2025-04-13
+ALG-0582,PAT-01409,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2026-11-16
+ALG-0583,PAT-00857,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2024-10-23
+ALG-0584,PAT-00857,Latex,ENVIRONMENTAL,SEVERE,Contact dermatitis,2025-07-08
+ALG-0585,PAT-02308,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2025-06-14
+ALG-0586,PAT-01918,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2026-10-30
+ALG-0587,PAT-00778,Egg Protein,FOOD,MODERATE,Mild skin rash,2024-08-01
+ALG-0588,PAT-01251,Egg Protein,FOOD,MODERATE,Mild skin rash,2026-11-21
+ALG-0589,PAT-01513,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2025-02-05
+ALG-0590,PAT-00396,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2026-01-22
+ALG-0591,PAT-00798,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2025-07-16
+ALG-0592,PAT-01421,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2025-05-21
+ALG-0593,PAT-02407,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2025-07-20
+ALG-0594,PAT-02407,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2024-12-11
+ALG-0595,PAT-01780,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-06-08
+ALG-0596,PAT-01213,Egg Protein,FOOD,MILD,Mild skin rash,2026-03-14
+ALG-0597,PAT-00595,Latex,ENVIRONMENTAL,SEVERE,Contact dermatitis,2024-11-20
+ALG-0598,PAT-01724,Egg Protein,FOOD,MILD,Mild skin rash,2026-07-10
+ALG-0599,PAT-01724,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2024-09-24
+ALG-0600,PAT-02535,Dust Mites / Pollen,ENVIRONMENTAL,SEVERE,Allergic rhinitis and wheezing,2026-06-02
+ALG-0601,PAT-01556,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2026-06-17
+ALG-0602,PAT-00254,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2024-12-01
+ALG-0603,PAT-00105,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2024-07-11
+ALG-0604,PAT-02301,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2025-01-07
+ALG-0605,PAT-01878,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2025-08-13
+ALG-0606,PAT-01878,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-03-02
+ALG-0607,PAT-00641,Egg Protein,FOOD,MODERATE,Mild skin rash,2025-03-29
+ALG-0608,PAT-01914,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2026-09-12
+ALG-0609,PAT-01046,Egg Protein,FOOD,SEVERE,Mild skin rash,2026-11-09
+ALG-0610,PAT-01046,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-09-12
+ALG-0611,PAT-00046,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2025-10-20
+ALG-0612,PAT-01288,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2026-01-16
+ALG-0613,PAT-00368,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2026-02-02
+ALG-0614,PAT-01059,Peanuts / Tree Nuts,FOOD,SEVERE,Hives and throat tightness,2026-03-14
+ALG-0615,PAT-00993,Contrast Dye (Iodinated),DRUG,SEVERE,"Flushing, nausea, and hypotension",2025-12-13
+ALG-0616,PAT-00993,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2025-12-31
+ALG-0617,PAT-02878,Aspirin / NSAIDs,DRUG,SEVERE,Bronchospasm and gastric irritation,2024-07-04
+ALG-0618,PAT-01585,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2026-09-16
+ALG-0619,PAT-01192,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2026-09-03
+ALG-0620,PAT-00374,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2026-11-07
+ALG-0621,PAT-00283,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2025-06-25
+ALG-0622,PAT-00365,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2025-12-26
+ALG-0623,PAT-00820,Peanuts / Tree Nuts,FOOD,SEVERE,Hives and throat tightness,2026-03-08
+ALG-0624,PAT-01779,Aspirin / NSAIDs,DRUG,SEVERE,Bronchospasm and gastric irritation,2026-01-11
+ALG-0625,PAT-01504,Penicillin / Amoxicillin,DRUG,SEVERE,Maculopapular rash and urticaria,2026-09-03
+ALG-0626,PAT-01504,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2026-04-09
+ALG-0627,PAT-02720,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2025-10-25
+ALG-0628,PAT-01272,Egg Protein,FOOD,MILD,Mild skin rash,2024-08-26
+ALG-0629,PAT-02998,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2025-03-01
+ALG-0630,PAT-02491,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2026-01-19
+ALG-0631,PAT-02787,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2024-07-08
+ALG-0632,PAT-01182,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2025-04-13
+ALG-0633,PAT-00710,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2026-11-06
+ALG-0634,PAT-02852,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-12-07
+ALG-0635,PAT-02917,Sulfa Drugs (Sulfamethoxazole),DRUG,SEVERE,Skin rash and facial swelling,2026-02-21
+ALG-0636,PAT-00173,Dust Mites / Pollen,ENVIRONMENTAL,SEVERE,Allergic rhinitis and wheezing,2025-03-29
+ALG-0637,PAT-01691,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2025-10-14
+ALG-0638,PAT-00521,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2025-08-22
+ALG-0639,PAT-02212,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2025-01-29
+ALG-0640,PAT-02356,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2024-09-26
+ALG-0641,PAT-02833,Cephalosporins,DRUG,SEVERE,Pruritus and mild angioedema,2026-03-05
+ALG-0642,PAT-00686,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2025-05-06
+ALG-0643,PAT-02609,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2025-11-25
+ALG-0644,PAT-02133,Egg Protein,FOOD,MILD,Mild skin rash,2025-11-04
+ALG-0645,PAT-01064,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2024-08-16
+ALG-0646,PAT-01064,Aspirin / NSAIDs,DRUG,SEVERE,Bronchospasm and gastric irritation,2025-10-27
+ALG-0647,PAT-00835,Egg Protein,FOOD,SEVERE,Mild skin rash,2026-07-17
+ALG-0648,PAT-01475,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2024-09-18
+ALG-0649,PAT-01475,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2024-12-20
+ALG-0650,PAT-01895,Egg Protein,FOOD,MODERATE,Mild skin rash,2025-04-23
+ALG-0651,PAT-01895,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2026-07-11
+ALG-0652,PAT-02769,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2026-11-04
+ALG-0653,PAT-02203,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2026-08-08
+ALG-0654,PAT-02445,Egg Protein,FOOD,MILD,Mild skin rash,2025-11-24
+ALG-0655,PAT-01308,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2025-07-14
+ALG-0656,PAT-02348,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2025-04-24
+ALG-0657,PAT-01232,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2026-09-05
+ALG-0658,PAT-01505,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2024-06-27
+ALG-0659,PAT-02304,Cephalosporins,DRUG,SEVERE,Pruritus and mild angioedema,2024-12-11
+ALG-0660,PAT-02316,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2026-05-01
+ALG-0661,PAT-00685,Sulfa Drugs (Sulfamethoxazole),DRUG,SEVERE,Skin rash and facial swelling,2026-03-23
+ALG-0662,PAT-00638,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2025-05-24
+ALG-0663,PAT-01336,Aspirin / NSAIDs,DRUG,SEVERE,Bronchospasm and gastric irritation,2024-12-17
+ALG-0664,PAT-01336,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2026-11-09
+ALG-0665,PAT-00262,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2026-08-17
+ALG-0666,PAT-02757,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2026-08-31
+ALG-0667,PAT-01142,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2025-06-05
+ALG-0668,PAT-01992,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2025-05-31
+ALG-0669,PAT-01320,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-05-20
+ALG-0670,PAT-00721,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2025-11-12
+ALG-0671,PAT-01110,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2025-06-14
+ALG-0672,PAT-01824,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2024-12-18
+ALG-0673,PAT-02492,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2024-11-28
+ALG-0674,PAT-02492,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2026-07-12
+ALG-0675,PAT-01456,Contrast Dye (Iodinated),DRUG,SEVERE,"Flushing, nausea, and hypotension",2026-05-11
+ALG-0676,PAT-01456,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2025-05-11
+ALG-0677,PAT-01631,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2026-09-12
+ALG-0678,PAT-01501,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-12-16
+ALG-0679,PAT-01289,Shellfish / Prawns,FOOD,SEVERE,Urticaria and abdominal cramps,2025-05-26
+ALG-0680,PAT-01289,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2025-12-11
+ALG-0681,PAT-02622,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2026-02-15
+ALG-0682,PAT-02945,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2026-04-26
+ALG-0683,PAT-02934,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2025-08-19
+ALG-0684,PAT-02102,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2026-01-06
+ALG-0685,PAT-02894,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2025-04-18
+ALG-0686,PAT-01785,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2024-07-29
+ALG-0687,PAT-00827,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2026-02-20
+ALG-0688,PAT-02196,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2025-04-09
+ALG-0689,PAT-00771,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2025-02-02
+ALG-0690,PAT-02467,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2024-08-25
+ALG-0691,PAT-02009,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2024-09-19
+ALG-0692,PAT-01671,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2026-11-03
+ALG-0693,PAT-01735,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2024-12-01
+ALG-0694,PAT-01735,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2024-12-09
+ALG-0695,PAT-01422,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2026-01-28
+ALG-0696,PAT-02886,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2026-07-27
+ALG-0697,PAT-00239,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2025-08-01
+ALG-0698,PAT-00861,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-07-22
+ALG-0699,PAT-00329,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2025-06-18
+ALG-0700,PAT-02569,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2025-09-22
+ALG-0701,PAT-02569,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2024-11-16
+ALG-0702,PAT-00321,Shellfish / Prawns,FOOD,SEVERE,Urticaria and abdominal cramps,2025-06-29
+ALG-0703,PAT-00687,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2024-07-10
+ALG-0704,PAT-00523,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2026-05-29
+ALG-0705,PAT-00293,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2026-07-22
+ALG-0706,PAT-02664,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2024-12-11
+ALG-0707,PAT-00920,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2026-05-15
+ALG-0708,PAT-02113,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2026-09-09
+ALG-0709,PAT-02548,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2024-09-25
+ALG-0710,PAT-01460,Egg Protein,FOOD,SEVERE,Mild skin rash,2025-04-16
+ALG-0711,PAT-00862,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2026-11-16
+ALG-0712,PAT-02629,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-03-29
+ALG-0713,PAT-00732,Aspirin / NSAIDs,DRUG,SEVERE,Bronchospasm and gastric irritation,2024-07-27
+ALG-0714,PAT-00302,Egg Protein,FOOD,MODERATE,Mild skin rash,2025-06-11
+ALG-0715,PAT-01235,Egg Protein,FOOD,MODERATE,Mild skin rash,2024-11-05
+ALG-0716,PAT-01177,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2024-09-14
+ALG-0717,PAT-02095,Aspirin / NSAIDs,DRUG,SEVERE,Bronchospasm and gastric irritation,2026-01-29
+ALG-0718,PAT-00879,Penicillin / Amoxicillin,DRUG,SEVERE,Maculopapular rash and urticaria,2025-08-09
+ALG-0719,PAT-01376,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2025-07-27
+ALG-0720,PAT-02469,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2024-09-17
+ALG-0721,PAT-01359,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2026-07-03
+ALG-0722,PAT-02413,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2025-05-05
+ALG-0723,PAT-02390,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2026-06-19
+ALG-0724,PAT-02310,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2025-11-30
+ALG-0725,PAT-02310,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-05-24
+ALG-0726,PAT-02075,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2025-11-04
+ALG-0727,PAT-02808,Penicillin / Amoxicillin,DRUG,SEVERE,Maculopapular rash and urticaria,2026-02-08
+ALG-0728,PAT-02808,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2026-08-11
+ALG-0729,PAT-00947,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2025-04-14
+ALG-0730,PAT-01741,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2025-07-07
+ALG-0731,PAT-01741,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2026-03-22
+ALG-0732,PAT-02957,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2024-09-02
+ALG-0733,PAT-00821,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2026-07-05
+ALG-0734,PAT-02302,Egg Protein,FOOD,MILD,Mild skin rash,2026-02-19
+ALG-0735,PAT-02463,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2026-04-11
+ALG-0736,PAT-02849,Egg Protein,FOOD,SEVERE,Mild skin rash,2024-12-27
+ALG-0737,PAT-00618,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2026-09-16
+ALG-0738,PAT-01523,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2024-11-12
+ALG-0739,PAT-01173,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2026-09-09
+ALG-0740,PAT-01173,Egg Protein,FOOD,MODERATE,Mild skin rash,2026-01-26
+ALG-0741,PAT-02908,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2025-08-10
+ALG-0742,PAT-00148,Egg Protein,FOOD,MODERATE,Mild skin rash,2024-12-10
+ALG-0743,PAT-00148,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2026-10-14
+ALG-0744,PAT-02958,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2024-08-19
+ALG-0745,PAT-01400,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2026-08-06
+ALG-0746,PAT-01020,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2026-03-04
+ALG-0747,PAT-01392,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2026-09-04
+ALG-0748,PAT-00709,Shellfish / Prawns,FOOD,SEVERE,Urticaria and abdominal cramps,2025-05-24
+ALG-0749,PAT-00263,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2024-08-16
+ALG-0750,PAT-01442,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2026-10-05
+ALG-0751,PAT-01442,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2026-09-27
+ALG-0752,PAT-00259,Aspirin / NSAIDs,DRUG,SEVERE,Bronchospasm and gastric irritation,2026-08-05
+ALG-0753,PAT-02008,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2025-03-06
+ALG-0754,PAT-00802,Egg Protein,FOOD,MILD,Mild skin rash,2024-12-05
+ALG-0755,PAT-01174,Egg Protein,FOOD,MODERATE,Mild skin rash,2025-11-01
+ALG-0756,PAT-01174,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-04-16
+ALG-0757,PAT-02496,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2025-10-24
+ALG-0758,PAT-01721,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2026-08-01
+ALG-0759,PAT-00088,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2025-08-27
+ALG-0760,PAT-01772,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2025-04-30
+ALG-0761,PAT-01772,Egg Protein,FOOD,MODERATE,Mild skin rash,2026-08-04
+ALG-0762,PAT-02182,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2026-06-16
+ALG-0763,PAT-02182,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2024-07-27
+ALG-0764,PAT-02352,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2024-10-01
+ALG-0765,PAT-02315,Egg Protein,FOOD,MODERATE,Mild skin rash,2026-01-14
+ALG-0766,PAT-00622,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2025-01-28
+ALG-0767,PAT-01048,Egg Protein,FOOD,MODERATE,Mild skin rash,2025-01-31
+ALG-0768,PAT-01927,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2025-08-28
+ALG-0769,PAT-00418,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2026-04-01
+ALG-0770,PAT-01467,Shellfish / Prawns,FOOD,SEVERE,Urticaria and abdominal cramps,2026-10-21
+ALG-0771,PAT-01949,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2024-12-01
+ALG-0772,PAT-01949,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-04-02
+ALG-0773,PAT-01315,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2026-10-12
+ALG-0774,PAT-01701,Egg Protein,FOOD,SEVERE,Mild skin rash,2026-10-28
+ALG-0775,PAT-00432,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2025-05-27
+ALG-0776,PAT-00432,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2025-06-01
+ALG-0777,PAT-00071,Cephalosporins,DRUG,SEVERE,Pruritus and mild angioedema,2026-05-20
+ALG-0778,PAT-02235,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2024-10-16
+ALG-0779,PAT-00191,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2024-10-12
+ALG-0780,PAT-00315,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2026-11-29
+ALG-0781,PAT-00315,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2024-08-15
+ALG-0782,PAT-00160,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2025-09-17
+ALG-0783,PAT-00874,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2025-11-12
+ALG-0784,PAT-02660,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2025-09-05
+ALG-0785,PAT-00665,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2024-08-30
+ALG-0786,PAT-00736,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2024-08-04
+ALG-0787,PAT-00421,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2024-11-20
+ALG-0788,PAT-00421,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2025-04-17
+ALG-0789,PAT-00573,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2026-05-15
+ALG-0790,PAT-00859,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2024-06-26
+ALG-0791,PAT-01386,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2025-12-26
+ALG-0792,PAT-01386,Egg Protein,FOOD,MILD,Mild skin rash,2025-05-02
+ALG-0793,PAT-02857,Contrast Dye (Iodinated),DRUG,SEVERE,"Flushing, nausea, and hypotension",2026-08-15
+ALG-0794,PAT-02857,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2024-10-05
+ALG-0795,PAT-02882,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2026-07-27
+ALG-0796,PAT-02882,Egg Protein,FOOD,MILD,Mild skin rash,2025-02-27
+ALG-0797,PAT-00733,Shellfish / Prawns,FOOD,SEVERE,Urticaria and abdominal cramps,2024-12-10
+ALG-0798,PAT-00733,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2026-04-01
+ALG-0799,PAT-02505,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2026-10-22
+ALG-0800,PAT-01711,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2025-02-27
+ALG-0801,PAT-02098,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2025-09-24
+ALG-0802,PAT-02403,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-06-06
+ALG-0803,PAT-00559,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2024-11-28
+ALG-0804,PAT-00783,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2025-08-14
+ALG-0805,PAT-00783,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-11-25
+ALG-0806,PAT-00628,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2025-07-05
+ALG-0807,PAT-00628,Penicillin / Amoxicillin,DRUG,SEVERE,Maculopapular rash and urticaria,2026-01-17
+ALG-0808,PAT-02276,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2024-09-21
+ALG-0809,PAT-01455,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2024-06-24
+ALG-0810,PAT-01063,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2025-12-13
+ALG-0811,PAT-02615,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2026-08-29
+ALG-0812,PAT-02398,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-12-08
+ALG-0813,PAT-00519,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2024-09-05
+ALG-0814,PAT-02519,Egg Protein,FOOD,MILD,Mild skin rash,2026-03-16
+ALG-0815,PAT-01677,Egg Protein,FOOD,MILD,Mild skin rash,2024-07-19
+ALG-0816,PAT-00945,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-04-09
+ALG-0817,PAT-00546,Latex,ENVIRONMENTAL,SEVERE,Contact dermatitis,2026-01-28
+ALG-0818,PAT-00546,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-04-25
+ALG-0819,PAT-01690,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2026-08-11
+ALG-0820,PAT-02406,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2024-08-09
+ALG-0821,PAT-00467,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2024-09-10
+ALG-0822,PAT-02873,Penicillin / Amoxicillin,DRUG,SEVERE,Maculopapular rash and urticaria,2025-10-28
+ALG-0823,PAT-02873,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2025-07-22
+ALG-0824,PAT-01082,Aspirin / NSAIDs,DRUG,SEVERE,Bronchospasm and gastric irritation,2025-02-10
+ALG-0825,PAT-01309,Penicillin / Amoxicillin,DRUG,SEVERE,Maculopapular rash and urticaria,2026-03-30
+ALG-0826,PAT-00832,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2025-04-03
+ALG-0827,PAT-02770,Dust Mites / Pollen,ENVIRONMENTAL,SEVERE,Allergic rhinitis and wheezing,2025-12-11
+ALG-0828,PAT-00436,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2026-07-20
+ALG-0829,PAT-01377,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2025-09-09
+ALG-0830,PAT-02603,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2026-10-19
+ALG-0831,PAT-01093,Egg Protein,FOOD,MILD,Mild skin rash,2025-06-26
+ALG-0832,PAT-01319,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2026-07-05
+ALG-0833,PAT-02708,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2026-05-04
+ALG-0834,PAT-02924,Egg Protein,FOOD,MILD,Mild skin rash,2025-09-28
+ALG-0835,PAT-02924,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2025-08-16
+ALG-0836,PAT-02001,Peanuts / Tree Nuts,FOOD,SEVERE,Hives and throat tightness,2025-12-15
+ALG-0837,PAT-02001,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2026-09-24
+ALG-0838,PAT-02896,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2025-09-12
+ALG-0839,PAT-02896,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-12-23
+ALG-0840,PAT-01805,Contrast Dye (Iodinated),DRUG,SEVERE,"Flushing, nausea, and hypotension",2024-08-09
+ALG-0841,PAT-02023,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2024-07-23
+ALG-0842,PAT-02255,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2024-09-29
+ALG-0843,PAT-02049,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2024-07-02
+ALG-0844,PAT-02049,Egg Protein,FOOD,SEVERE,Mild skin rash,2026-04-17
+ALG-0845,PAT-00133,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2026-01-19
+ALG-0846,PAT-00322,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2024-10-03
+ALG-0847,PAT-02298,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2024-10-14
+ALG-0848,PAT-02298,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2025-10-14
+ALG-0849,PAT-01446,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2024-07-14
+ALG-0850,PAT-00412,Shellfish / Prawns,FOOD,SEVERE,Urticaria and abdominal cramps,2025-12-19
+ALG-0851,PAT-00853,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2026-03-12
+ALG-0852,PAT-02528,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2026-02-10
+ALG-0853,PAT-01732,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2024-08-13
+ALG-0854,PAT-02199,Egg Protein,FOOD,MILD,Mild skin rash,2025-11-24
+ALG-0855,PAT-01223,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2026-05-17
+ALG-0856,PAT-01223,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2026-05-01
+ALG-0857,PAT-00763,Cephalosporins,DRUG,SEVERE,Pruritus and mild angioedema,2026-06-20
+ALG-0858,PAT-02362,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2025-06-24
+ALG-0859,PAT-02601,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2026-06-25
+ALG-0860,PAT-01611,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2026-03-07
+ALG-0861,PAT-01611,Latex,ENVIRONMENTAL,SEVERE,Contact dermatitis,2024-08-10
+ALG-0862,PAT-00779,Aspirin / NSAIDs,DRUG,SEVERE,Bronchospasm and gastric irritation,2024-10-21
+ALG-0863,PAT-01384,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-05-21
+ALG-0864,PAT-02431,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2024-07-09
+ALG-0865,PAT-01101,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2026-09-18
+ALG-0866,PAT-01698,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2024-12-17
+ALG-0867,PAT-02466,Latex,ENVIRONMENTAL,SEVERE,Contact dermatitis,2025-09-10
+ALG-0868,PAT-02831,Egg Protein,FOOD,MODERATE,Mild skin rash,2025-11-11
+ALG-0869,PAT-02371,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2024-07-31
+ALG-0870,PAT-02482,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2026-07-15
+ALG-0871,PAT-00772,Contrast Dye (Iodinated),DRUG,SEVERE,"Flushing, nausea, and hypotension",2024-12-25
+ALG-0872,PAT-00355,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2025-09-02
+ALG-0873,PAT-00355,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2025-12-14
+ALG-0874,PAT-00144,Egg Protein,FOOD,MILD,Mild skin rash,2026-11-26
+ALG-0875,PAT-00144,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2026-07-21
+ALG-0876,PAT-02746,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-08-28
+ALG-0877,PAT-01821,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2026-04-23
+ALG-0878,PAT-00340,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2024-07-12
+ALG-0879,PAT-01864,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2025-03-04
+ALG-0880,PAT-01864,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2025-02-28
+ALG-0881,PAT-01014,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2026-01-11
+ALG-0882,PAT-02435,Egg Protein,FOOD,MILD,Mild skin rash,2024-10-22
+ALG-0883,PAT-02969,Egg Protein,FOOD,MODERATE,Mild skin rash,2025-09-26
+ALG-0884,PAT-02969,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2025-09-18
+ALG-0885,PAT-02246,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2024-11-30
+ALG-0886,PAT-00411,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2026-08-28
+ALG-0887,PAT-01451,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2026-09-13
+ALG-0888,PAT-01202,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2025-01-03
+ALG-0889,PAT-01396,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2024-08-13
+ALG-0890,PAT-01387,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2025-12-18
+ALG-0891,PAT-00564,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2024-12-04
+ALG-0892,PAT-00564,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-11-10
+ALG-0893,PAT-02617,Egg Protein,FOOD,MILD,Mild skin rash,2025-08-05
+ALG-0894,PAT-01923,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2024-10-01
+ALG-0895,PAT-01791,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2025-04-23
+ALG-0896,PAT-00663,Egg Protein,FOOD,MILD,Mild skin rash,2024-09-14
+ALG-0897,PAT-00663,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2026-01-21
+ALG-0898,PAT-01561,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2026-11-09
+ALG-0899,PAT-00028,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2024-11-19
+ALG-0900,PAT-00747,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2024-09-09
+ALG-0901,PAT-02373,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-12-06
+ALG-0902,PAT-01351,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2026-03-14
+ALG-0903,PAT-01351,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2024-10-12
+ALG-0904,PAT-01760,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2026-04-03
+ALG-0905,PAT-01165,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2025-01-04
+ALG-0906,PAT-02567,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2024-11-17
+ALG-0907,PAT-02567,Egg Protein,FOOD,MODERATE,Mild skin rash,2025-01-05
+ALG-0908,PAT-00954,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2026-07-31
+ALG-0909,PAT-00060,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-02-11
+ALG-0910,PAT-02942,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2024-09-05
+ALG-0911,PAT-02836,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2025-01-17
+ALG-0912,PAT-02085,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2025-12-03
+ALG-0913,PAT-02408,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2024-09-12
+ALG-0914,PAT-01529,Contrast Dye (Iodinated),DRUG,SEVERE,"Flushing, nausea, and hypotension",2026-09-10
+ALG-0915,PAT-01529,Egg Protein,FOOD,MODERATE,Mild skin rash,2026-06-03
+ALG-0916,PAT-00051,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2025-03-06
+ALG-0917,PAT-02623,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2025-11-08
+ALG-0918,PAT-01789,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2026-05-08
+ALG-0919,PAT-02736,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2025-06-02
+ALG-0920,PAT-02842,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2025-01-21
+ALG-0921,PAT-00891,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2025-03-26
+ALG-0922,PAT-02149,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-02-17
+ALG-0923,PAT-00444,Latex,ENVIRONMENTAL,SEVERE,Contact dermatitis,2025-09-05
+ALG-0924,PAT-00444,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2026-11-21
+ALG-0925,PAT-00506,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2025-01-17
+ALG-0926,PAT-00506,Egg Protein,FOOD,MILD,Mild skin rash,2025-03-06
+ALG-0927,PAT-02848,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2024-07-11
+ALG-0928,PAT-02848,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2024-11-19
+ALG-0929,PAT-01885,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2026-06-20
+ALG-0930,PAT-01118,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2026-04-28
+ALG-0931,PAT-01593,Egg Protein,FOOD,MILD,Mild skin rash,2025-01-25
+ALG-0932,PAT-00483,Egg Protein,FOOD,SEVERE,Mild skin rash,2025-05-18
+ALG-0933,PAT-02468,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2024-11-23
+ALG-0934,PAT-02468,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2024-11-21
+ALG-0935,PAT-02961,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2025-07-07
+ALG-0936,PAT-00342,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2025-11-25
+ALG-0937,PAT-00036,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-08-27
+ALG-0938,PAT-02372,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-08-17
+ALG-0939,PAT-00582,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2025-02-20
+ALG-0940,PAT-00582,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2026-09-19
+ALG-0941,PAT-02705,Dust Mites / Pollen,ENVIRONMENTAL,SEVERE,Allergic rhinitis and wheezing,2025-01-09
+ALG-0942,PAT-00373,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2024-08-16
+ALG-0943,PAT-01484,Sulfa Drugs (Sulfamethoxazole),DRUG,SEVERE,Skin rash and facial swelling,2026-01-23
+ALG-0944,PAT-01380,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2024-08-08
+ALG-0945,PAT-00464,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2025-08-25
+ALG-0946,PAT-00464,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-02-04
+ALG-0947,PAT-02026,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2024-10-25
+ALG-0948,PAT-02611,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-01-03
+ALG-0949,PAT-02879,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2025-01-29
+ALG-0950,PAT-01624,Sulfa Drugs (Sulfamethoxazole),DRUG,SEVERE,Skin rash and facial swelling,2024-12-28
+ALG-0951,PAT-00892,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-08-21
+ALG-0952,PAT-01856,Aspirin / NSAIDs,DRUG,SEVERE,Bronchospasm and gastric irritation,2025-11-30
+ALG-0953,PAT-02522,Cephalosporins,DRUG,MODERATE,Pruritus and mild angioedema,2025-06-17
+ALG-0954,PAT-02522,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2026-04-06
+ALG-0955,PAT-02423,Egg Protein,FOOD,MODERATE,Mild skin rash,2025-01-31
+ALG-0956,PAT-00838,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2026-01-19
+ALG-0957,PAT-00838,Penicillin / Amoxicillin,DRUG,SEVERE,Maculopapular rash and urticaria,2024-08-25
+ALG-0958,PAT-00831,Dust Mites / Pollen,ENVIRONMENTAL,SEVERE,Allergic rhinitis and wheezing,2025-04-04
+ALG-0959,PAT-00680,Dust Mites / Pollen,ENVIRONMENTAL,SEVERE,Allergic rhinitis and wheezing,2026-05-09
+ALG-0960,PAT-01940,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2025-11-09
+ALG-0961,PAT-00141,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2024-12-31
+ALG-0962,PAT-00535,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2025-12-31
+ALG-0963,PAT-00535,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2026-02-04
+ALG-0964,PAT-02068,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2025-01-19
+ALG-0965,PAT-01646,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2026-07-10
+ALG-0966,PAT-01646,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2025-11-24
+ALG-0967,PAT-01673,Cephalosporins,DRUG,MILD,Pruritus and mild angioedema,2026-06-19
+ALG-0968,PAT-02501,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2026-05-12
+ALG-0969,PAT-02055,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-04-15
+ALG-0970,PAT-01773,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2025-02-20
+ALG-0971,PAT-02184,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2026-11-08
+ALG-0972,PAT-02687,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2026-06-05
+ALG-0973,PAT-02273,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2026-03-10
+ALG-0974,PAT-00871,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2024-07-03
+ALG-0975,PAT-00871,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2026-01-08
+ALG-0976,PAT-00286,Aspirin / NSAIDs,DRUG,MILD,Bronchospasm and gastric irritation,2024-11-08
+ALG-0977,PAT-00286,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2024-09-25
+ALG-0978,PAT-02478,Shellfish / Prawns,FOOD,SEVERE,Urticaria and abdominal cramps,2024-08-07
+ALG-0979,PAT-02573,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2024-08-10
+ALG-0980,PAT-00662,Contrast Dye (Iodinated),DRUG,MILD,"Flushing, nausea, and hypotension",2025-06-14
+ALG-0981,PAT-00662,Latex,ENVIRONMENTAL,MODERATE,Contact dermatitis,2024-11-17
+ALG-0982,PAT-00275,Peanuts / Tree Nuts,FOOD,MILD,Hives and throat tightness,2025-05-07
+ALG-0983,PAT-00244,Egg Protein,FOOD,MODERATE,Mild skin rash,2025-04-17
+ALG-0984,PAT-01660,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2025-05-08
+ALG-0985,PAT-01453,Dust Mites / Pollen,ENVIRONMENTAL,SEVERE,Allergic rhinitis and wheezing,2025-07-02
+ALG-0986,PAT-00346,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2025-10-18
+ALG-0987,PAT-01249,Latex,ENVIRONMENTAL,SEVERE,Contact dermatitis,2024-11-20
+ALG-0988,PAT-01037,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2026-01-16
+ALG-0989,PAT-01891,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2025-01-24
+ALG-0990,PAT-02541,Dust Mites / Pollen,ENVIRONMENTAL,MILD,Allergic rhinitis and wheezing,2026-03-16
+ALG-0991,PAT-01649,Sulfa Drugs (Sulfamethoxazole),DRUG,MODERATE,Skin rash and facial swelling,2026-04-06
+ALG-0992,PAT-01649,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2026-11-13
+ALG-0993,PAT-01490,Aspirin / NSAIDs,DRUG,MODERATE,Bronchospasm and gastric irritation,2026-03-10
+ALG-0994,PAT-01189,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2025-01-26
+ALG-0995,PAT-00824,Latex,ENVIRONMENTAL,MILD,Contact dermatitis,2025-03-06
+ALG-0996,PAT-00824,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2024-09-17
+ALG-0997,PAT-02233,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2026-04-13
+ALG-0998,PAT-02990,Peanuts / Tree Nuts,FOOD,MODERATE,Hives and throat tightness,2025-05-06
+ALG-0999,PAT-01393,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2026-03-08
+ALG-1000,PAT-01449,Egg Protein,FOOD,MILD,Mild skin rash,2025-12-10
+ALG-1001,PAT-01798,Penicillin / Amoxicillin,DRUG,MODERATE,Maculopapular rash and urticaria,2024-06-29
+ALG-1002,PAT-02029,Contrast Dye (Iodinated),DRUG,MODERATE,"Flushing, nausea, and hypotension",2025-08-31
+ALG-1003,PAT-00272,Penicillin / Amoxicillin,DRUG,MILD,Maculopapular rash and urticaria,2024-10-06
+ALG-1004,PAT-00186,Sulfa Drugs (Sulfamethoxazole),DRUG,MILD,Skin rash and facial swelling,2025-01-04
+ALG-1005,PAT-00840,Shellfish / Prawns,FOOD,MODERATE,Urticaria and abdominal cramps,2024-08-19
+ALG-1006,PAT-00226,Latex,ENVIRONMENTAL,SEVERE,Contact dermatitis,2026-09-13
+ALG-1007,PAT-00590,Dust Mites / Pollen,ENVIRONMENTAL,MODERATE,Allergic rhinitis and wheezing,2024-08-03
+ALG-1008,PAT-01889,Egg Protein,FOOD,MILD,Mild skin rash,2025-02-08
+ALG-1009,PAT-01354,Egg Protein,FOOD,MILD,Mild skin rash,2026-09-28
+ALG-1010,PAT-02272,Shellfish / Prawns,FOOD,MILD,Urticaria and abdominal cramps,2026-11-17
+ALG-1011,PAT-00170,Peanuts / Tree Nuts,FOOD,SEVERE,Hives and throat tightness,2024-12-25

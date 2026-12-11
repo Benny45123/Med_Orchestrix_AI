@@ -1,0 +1,17 @@
+department_id,department_code,department_name,floor_number,wing,phone_extension,is_emergency_capable,is_active
+DEPT-01,CARD,Cardiology,3,East Wing,301,True,True
+DEPT-02,NEUR,Neurology,4,East Wing,401,True,True
+DEPT-03,ORTH,Orthopedics,2,West Wing,201,True,True
+DEPT-04,ENDO,Endocrinology,2,East Wing,205,False,True
+DEPT-05,PEDI,Pediatrics,3,West Wing,305,True,True
+DEPT-06,OBGY,Obstetrics & Gynecology,3,South Wing,310,True,True
+DEPT-07,EMER,Emergency Medicine,0,Ground Trauma Block,100,True,True
+DEPT-08,GMED,General Medicine,1,East Wing,105,True,True
+DEPT-09,GSUR,General Surgery,2,North Wing,210,True,True
+DEPT-10,PULM,Pulmonology,4,West Wing,405,True,True
+DEPT-11,GAST,Gastroenterology,2,South Wing,215,False,True
+DEPT-12,NEPH,Nephrology,4,South Wing,410,False,True
+DEPT-13,ONCO,Oncology,5,East Wing,501,False,True
+DEPT-14,DERM,Dermatology,1,West Wing,110,False,True
+DEPT-15,ENT,ENT,1,South Wing,115,False,True
+DEPT-16,RADI,Radiology & Diagnostics,0,Diagnostic Block,120,True,True

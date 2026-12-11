@@ -1,0 +1,41 @@
+medication_id,drug_code,generic_name,brand_name,therapeutic_class,dosage_form,strength,schedule_category,unit_price_inr,reorder_level
+MED-01,DRG-001,Paracetamol,Dolo 650,Analgesic/Antipyretic,Tablet,650 mg,OTC,3.50,500
+MED-02,DRG-002,Amoxicillin + Clavulanate,Augmentin 625 Duo,Antibiotic,Tablet,625 mg,SCHEDULE_H,22.00,300
+MED-03,DRG-003,Pantoprazole,Pan 40,PPI / Antacid,Tablet,40 mg,SCHEDULE_H,11.50,400
+MED-04,DRG-004,Aspirin,Ecosprin 75,Antiplatelet,Tablet,75 mg,OTC,1.50,400
+MED-05,DRG-005,Atorvastatin,Atorva 20,Statin,Tablet,20 mg,SCHEDULE_H,14.00,350
+MED-06,DRG-006,Telmisartan,Telma 40,Antihypertensive,Tablet,40 mg,SCHEDULE_H,16.50,350
+MED-07,DRG-007,Amlodipine,Amlong 5,Antihypertensive,Tablet,5 mg,SCHEDULE_H,6.00,350
+MED-08,DRG-008,Metformin,Glycomet 500 SR,Antidiabetic,Tablet,500 mg,SCHEDULE_H,4.50,450
+MED-09,DRG-009,Glimepiride + Metformin,Glycomet-GP 1,Antidiabetic,Tablet,1mg/500mg,SCHEDULE_H,13.00,300
+MED-10,DRG-010,Insulin Glargine,Lantus SoloStar,Insulin,Pen Injection,100 IU/mL,SCHEDULE_H,680.00,60
+MED-11,DRG-011,Azithromycin,Azithral 500,Macrolide Antibiotic,Tablet,500 mg,SCHEDULE_H,24.00,250
+MED-12,DRG-012,Ceftriaxone,Monocef 1g IV,Cephalosporin,Injection,1 g,SCHEDULE_H1,68.00,200
+MED-13,DRG-013,Meropenem,Meronem 1g IV,Carbapenem Antibiotic,Injection,1 g,SCHEDULE_H1,980.00,50
+MED-14,DRG-014,Clopidogrel,Clopilet 75,Antiplatelet,Tablet,75 mg,SCHEDULE_H,12.00,250
+MED-15,DRG-015,Enoxaparin,Clexane 40mg,Anticoagulant,Prefilled Syringe,40 mg,SCHEDULE_H,460.00,80
+MED-16,DRG-016,Furosemide,Lasix 40,Loop Diuretic,Tablet,40 mg,SCHEDULE_H,2.50,300
+MED-17,DRG-017,Metoprolol Succinate,Betaloc 50,Beta Blocker,Tablet,50 mg,SCHEDULE_H,11.00,250
+MED-18,DRG-018,Levothyroxine,Thyronorm 50,Thyroid Hormone,Tablet,50 mcg,SCHEDULE_H,3.00,300
+MED-19,DRG-019,Salbutamol,Asthalin Inhaler,Bronchodilator,Inhaler,100 mcg,SCHEDULE_H,145.00,100
+MED-20,DRG-020,Budesonide + Formoterol,Foracort 200,ICS/LABA Inhaler,Inhaler,200 mcg,SCHEDULE_H,395.00,80
+MED-21,DRG-021,Montelukast + Levocetirizine,Montair-LC,Antiallergic,Tablet,10mg/5mg,SCHEDULE_H,19.00,300
+MED-22,DRG-022,Ondansetron,Ondem 4,Antiemetic,Tablet,4 mg,SCHEDULE_H,6.50,300
+MED-23,DRG-023,Diclofenac Sodium,Voveran SR 100,NSAID,Tablet,100 mg,SCHEDULE_H,12.00,250
+MED-24,DRG-024,Tramadol,Ultracet,Opioid Analgesic,Tablet,37.5mg/325mg,SCHEDULE_H1,18.00,120
+MED-25,DRG-025,Levetiracetam,Levicip 500,Antiepileptic,Tablet,500 mg,SCHEDULE_H,16.00,200
+MED-26,DRG-026,Sumatriptan,Suminat 50,Antimigraine,Tablet,50 mg,SCHEDULE_H,45.00,100
+MED-27,DRG-027,Calcium + Vitamin D3,Shelcal 500,Supplement,Tablet,500mg/250IU,OTC,9.00,350
+MED-28,DRG-028,Ferrous Ascorbate + Folic Acid,Orofer XT,Hematinic,Tablet,100mg/1.5mg,OTC,17.50,300
+MED-29,DRG-029,Piperacillin + Tazobactam,Piptaz 4.5g IV,Broad-Spectrum Antibiotic,Injection,4.5 g,SCHEDULE_H1,285.00,100
+MED-30,DRG-030,Normal Saline 0.9%,NS 500mL IV,IV Fluid,IV Bottle,500 mL,OTC,42.00,400
+MED-31,DRG-031,Ringer Lactate,RL 500mL IV,IV Fluid,IV Bottle,500 mL,OTC,48.00,350
+MED-32,DRG-032,Hydrocortisone,Primacort 100mg IV,Corticosteroid,Injection,100 mg,SCHEDULE_H,55.00,150
+MED-33,DRG-033,Morphine Sulfate,Vermor 10mg,Narcotic Analgesic,Injection,10 mg/mL,NARCOTIC,95.00,30
+MED-34,DRG-034,Midazolam,Mezolam 5mg,Sedative,Injection,5 mg/mL,SCHEDULE_H1,62.00,50
+MED-35,DRG-035,Cisplatin,Cisplat 50mg,Chemotherapy,Injection,50 mg,SCHEDULE_H1,520.00,25
+MED-36,DRG-036,Mupirocin Ointment,T-Bact 2%,Topical Antibiotic,Ointment,5 g,SCHEDULE_H,135.00,120
+MED-37,DRG-037,Cetirizine,Okacet 10,Antihistamine,Tablet,10 mg,OTC,3.00,400
+MED-38,DRG-038,ORS Powder,Electral Sachet,Rehydration,Sachet,21.8 g,OTC,22.00,350
+MED-39,DRG-039,Domperidone + Rabeprazole,Rablet-D,Prokinetic/PPI,Capsule,30mg/20mg,SCHEDULE_H,18.00,250
+MED-40,DRG-040,Erythropoietin,Eprex 4000 IU,Hematopoietic,Prefilled Syringe,4000 IU,SCHEDULE_H,780.00,40

@@ -1,0 +1,9 @@
+role_id,role_name,description,requires_mfa
+ROLE-01,DOCTOR,"Attending physician with access to assigned patient clinical records, orders, and prescriptions.",True
+ROLE-02,NURSE,"Ward/ICU nursing staff with access to assigned inpatients, vitals, nursing tasks, and shift handovers.",False
+ROLE-03,ADMINISTRATOR,"Hospital operations leader with hospital-wide KPIs, capacity, root-cause analytics, and workflow approvals.",True
+ROLE-04,RECEPTIONIST,"Front-desk staff for patient registration, doctor lookup, and appointment booking/rescheduling.",False
+ROLE-05,PATIENT,"Patient portal user restricted strictly to own appointments, lab reports, and prescriptions.",False
+ROLE-06,PHARMACIST,"Pharmacy personnel managing prescription dispensing, batch stock, expiry tracking, and reorders.",False
+ROLE-07,INVENTORY_MANAGER,"Supply chain staff managing clinical consumables, suppliers, and procurement orders.",False
+ROLE-08,SUPER_ADMIN,"Full security, RBAC policy, audit log, and system configuration governance.",True
