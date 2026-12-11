@@ -1,0 +1,40 @@
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+
+from app.config import get_settings
+from app.database import check_db_health
+
+settings = get_settings()
+
+app = FastAPI(
+    title=settings.app_name,
+    version=settings.app_version,
+    description="Role-aware Hospital Intelligence & Workflow Orchestration API",
+)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=settings.cors_origin_list,
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+
+@app.get("/", tags=["System"])
+def root() -> dict[str, str]:
+    return {
+        "service": settings.app_name,
+        "version": settings.app_version,
+        "docs": "/docs",
+    }
+
+
+@app.get("/health", tags=["System"])
+def health() -> dict[str, object]:
+    db_status = check_db_health()
+    return {
+        "status": "ok" if db_status["connected"] else "degraded",
+        "environment": settings.app_env,
+        "database": db_status,
+    }
