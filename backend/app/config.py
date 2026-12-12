@@ -11,6 +11,7 @@ class Settings(BaseSettings):
     app_version: str = "0.1.0"
     app_env: str = "development"
     database_url: str = ""
+    jwt_secret: str = "dev-medorchestrix-change-in-prod"
     cors_origins: str = "http://localhost:3000,http://localhost:5173"
 
     model_config = SettingsConfigDict(
