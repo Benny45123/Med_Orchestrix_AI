@@ -4,6 +4,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.config import get_settings
 from app.database import check_db_health
 from app.routers.auth import router as auth_router
+from app.routers.clinical import router as clinical_router
 
 settings = get_settings()
 
@@ -22,6 +23,7 @@ app.add_middleware(
 )
 
 app.include_router(auth_router)
+app.include_router(clinical_router)
 
 
 @app.get("/", tags=["System"])
