@@ -1,1 +1,1 @@
-﻿"""Domain services for MedOrchestrix AI / HospitalOS."""
+"""Domain services for MedOrchestrix AI / HospitalOS."""
