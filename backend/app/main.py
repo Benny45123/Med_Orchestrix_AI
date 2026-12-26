@@ -1,4 +1,4 @@
-﻿from fastapi import FastAPI
+from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.config import get_settings
@@ -6,6 +6,8 @@ from app.database import check_db_health
 from app.routers.auth import router as auth_router
 from app.routers.clinical import router as clinical_router
 from app.routers.ews import router as ews_router
+from app.routers.knowledge import router as knowledge_router
+from app.routers.lab_explainer import router as lab_explainer_router
 from app.routers.operations import router as operations_router
 from app.routers.pharmacy import router as pharmacy_router
 
@@ -28,8 +30,10 @@ app.add_middleware(
 app.include_router(auth_router)
 app.include_router(clinical_router)
 app.include_router(ews_router)
+app.include_router(lab_explainer_router)
 app.include_router(operations_router)
 app.include_router(pharmacy_router)
+app.include_router(knowledge_router)
 
 
 @app.get("/", tags=["System"])
