@@ -19,6 +19,10 @@ export default function PharmacyInventoryHub() {
   });
 
   async function loadAll() {
+    setPhmAlerts([]);
+    setRxQueue([]);
+    setInvAlerts([]);
+    setSuppliers([]);
     try {
       const [pa, rx] = await Promise.all([
         apiRequest('/api/v1/pharmacy/alerts?limit=10'),

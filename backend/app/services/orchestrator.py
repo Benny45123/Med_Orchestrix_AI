@@ -12,14 +12,14 @@ from app.services.numeric_verifier import verify_response_numbers
 from app.services.rag import search_policies
 
 ROLE_AGENT_ACCESS: dict[str, set[str]] = {
-    "SUPER_ADMIN": {"clinical", "ews", "operations", "pharmacy", "inventory", "approvals", "audit", "knowledge"},
-    "ADMINISTRATOR": {"operations", "pharmacy", "inventory", "approvals", "audit", "knowledge"},
-    "DOCTOR": {"clinical", "ews", "operations", "pharmacy", "approvals", "knowledge"},
-    "NURSE": {"clinical", "ews", "operations", "knowledge"},
-    "PHARMACIST": {"pharmacy", "inventory", "approvals", "knowledge"},
-    "INVENTORY_MANAGER": {"inventory", "approvals", "knowledge"},
-    "RECEPTIONIST": {"knowledge"},
-    "PATIENT": {"patient_self", "knowledge"},
+    "SUPER_ADMIN": {"clinical", "ews", "operations", "pharmacy", "inventory", "approvals", "audit", "billing", "directory", "greeting", "knowledge"},
+    "ADMINISTRATOR": {"operations", "pharmacy", "inventory", "approvals", "audit", "billing", "directory", "greeting", "knowledge"},
+    "DOCTOR": {"clinical", "ews", "operations", "pharmacy", "approvals", "directory", "greeting", "knowledge"},
+    "NURSE": {"clinical", "ews", "operations", "directory", "greeting", "knowledge"},
+    "PHARMACIST": {"pharmacy", "inventory", "approvals", "directory", "greeting", "knowledge"},
+    "INVENTORY_MANAGER": {"inventory", "approvals", "directory", "greeting", "knowledge"},
+    "RECEPTIONIST": {"billing", "directory", "greeting", "knowledge"},
+    "PATIENT": {"patient_self", "billing", "directory", "greeting", "knowledge"},
 }
 
 PAT_ID_RE = re.compile(r"\b(PAT-\d{5})\b", re.IGNORECASE)
@@ -46,9 +46,80 @@ def _detect_intents(message: str, role_name: str) -> list[str]:
     if any(k in q for k in ("sop", "policy", "protocol", "guideline", "threshold", "sbar", "code heart", "code brain", "dengue", "aarogyasri", "pm-jay", "tat", "step-down", "waste", "rule")):
         intents.append("knowledge")
 
+    if any(k in q for k in ("bill", "bills", "invoice", "invoices", "payment", "charges", "amount due")):
+        intents.append("billing")
+    if any(k in q for k in ("doctor", "doctors", "physician", "specialist", "cardiologist", "department", "departments", "staff list", "who are")):
+        intents.append("directory")
+
+    clean_q = q.strip(" !?.,")
+    if clean_q in {"hi", "hey", "hello", "hii", "help", "yo", "good morning", "good evening", "what can you do", "who am i", "my role"}:
+        return ["greeting"]
+
+    if not intents and is_groq_configured():
+        router_sys = (
+            "Classify the hospital user query into a JSON list of 1-2 domains from: "
+            "['operations', 'ews', 'clinical', 'pharmacy', 'inventory', 'approvals', 'audit', 'billing', 'directory', 'greeting', 'knowledge']. "
+            'Use "knowledge" for hospital SOPs/policies or out-of-domain questions. Return strict JSON: {"intents": [...]}.'
+        )
+        r = groq_chat(router_sys, f"Role: {role_name}\nQuery: {message}", json_mode=True, temperature=0.0, max_tokens=80, prefer_fast=True)
+        if r["ok"]:
+            try:
+                import json as _json
+                parsed_intents = _json.loads(r["content"]).get("intents") or []
+                valid = {"operations", "ews", "clinical", "pharmacy", "inventory", "approvals", "audit", "billing", "directory", "greeting", "knowledge"}
+                for item in parsed_intents:
+                    if item in valid:
+                        intents.append("patient_self" if (item == "clinical" and role_name == "PATIENT") else item)
+            except Exception:
+                pass
+
     if not intents:
         intents.append("knowledge")
-    return intents
+    return list(dict.fromkeys(intents))
+
+
+def _run_directory_agent(db: Session) -> dict[str, Any]:
+    total_doctors = int(db.execute(text("SELECT COUNT(*) FROM doctors")).scalar() or 0)
+    total_depts = int(db.execute(text("SELECT COUNT(*) FROM departments")).scalar() or 0)
+    docs = [dict(r) for r in db.execute(text("SELECT * FROM doctors LIMIT 12")).mappings().all()]
+    depts = [dict(r) for r in db.execute(text("SELECT * FROM departments LIMIT 15")).mappings().all()]
+    return {
+        "total_doctors": total_doctors,
+        "total_departments": total_depts,
+        "doctors": [
+            {
+                "doctor_id": d.get("doctor_id"),
+                "name": d.get("full_name") or d.get("name"),
+                "specialization": d.get("specialization") or d.get("specialty") or d.get("department_id"),
+            }
+            for d in docs
+        ],
+        "departments": [d.get("department_name") or d.get("name") for d in depts if d.get("department_name") or d.get("name")],
+    }
+
+
+def _run_billing_agent(db: Session, user: CurrentUser) -> dict[str, Any]:
+    if user.role_name == "PATIENT":
+        rows = [
+            dict(r)
+            for r in db.execute(
+                text(
+                    """
+                    SELECT invoice_id, total_amount_inr, payment_status, issued_at
+                    FROM billing_invoices
+                    WHERE patient_id = :pid
+                    ORDER BY issued_at DESC
+                    LIMIT 5
+                    """
+                ),
+                {"pid": user.linked_entity_id or ""},
+            ).mappings().all()
+        ]
+        return {"scope": "SELF_ONLY", "invoice_count": len(rows), "invoices": rows}
+
+    total_inv = int(db.execute(text("SELECT COUNT(*) FROM billing_invoices")).scalar() or 0)
+    pending_inv = int(db.execute(text("SELECT COUNT(*) FROM billing_invoices WHERE payment_status != 'PAID'")).scalar() or 0)
+    return {"scope": "HOSPITAL_WIDE", "total_invoices": total_inv, "pending_invoices": pending_inv}
 
 
 def _run_operations_agent(db: Session) -> dict[str, Any]:
@@ -103,13 +174,21 @@ def _run_ews_agent(db: Session) -> dict[str, Any]:
     for r in rows:
         d = dict(r)
         ews = compute_ews(d)
+        ews_score = ews.get("total_score", ews.get("score", 0))
+        risk_level = (
+            ews.get("risk_level")
+            or ews.get("risk_band")
+            or ews.get("risk_category")
+            or ews.get("risk_tier")
+            or ("HIGH" if ews_score >= 7 else "MEDIUM" if ews_score >= 5 else "LOW")
+        )
         ranked.append(
             {
                 "patient_id": d["patient_id"],
                 "patient_name": d["patient_name"],
                 "ward_name": d["ward_name"],
-                "ews_score": ews["total_score"],
-                "risk_level": ews["risk_level"],
+                "ews_score": ews_score,
+                "risk_level": risk_level,
             }
         )
     ranked.sort(key=lambda x: x["ews_score"], reverse=True)
@@ -225,6 +304,7 @@ def run_orchestrated_chat(
     *,
     top_k: int = 3,
     rag_mode: str = "hybrid_rrf",
+    mode: str = "groq_verified",
 ) -> dict[str, Any]:
     t_start = time.perf_counter()
     intents = _detect_intents(message, user.role_name)
@@ -303,6 +383,41 @@ def run_orchestrated_chat(
     evidence: dict[str, Any] = {}
     answer_parts: list[str] = []
     hitl_requests: list[dict[str, Any]] = []
+
+    if "greeting" in permitted_intents:
+        agents_used.append("HospitalOS Role Assistant")
+        allowed_list = sorted(ROLE_AGENT_ACCESS.get(user.role_name, {"knowledge"}) - {"greeting"})
+        answer_parts.append(
+            f"Hi {user.full_name}! You are signed in as {user.role_name}. "
+            f"Your authorized workspaces are: {', '.join(allowed_list)}. "
+            "Ask me naturally about any of your permitted domains or Hospital SOPs."
+        )
+
+    if "directory" in permitted_intents:
+        agents_used.append("Hospital Directory Agent")
+        dir_data = _run_directory_agent(db)
+        evidence["directory"] = dir_data
+        names = ", ".join(
+            f"{d['name']} ({d['specialization']})" for d in dir_data["doctors"][:8] if d.get("name")
+        )
+        answer_parts.append(
+            f"Hospital Directory: {dir_data['total_doctors']} doctors across {dir_data['total_departments']} departments. "
+            f"Featured clinicians: {names}."
+        )
+
+    if "billing" in permitted_intents:
+        agents_used.append("Billing Agent")
+        bill_data = _run_billing_agent(db, user)
+        evidence["billing"] = bill_data
+        if bill_data["scope"] == "SELF_ONLY":
+            inv_summary = ", ".join(
+                f"{r['invoice_id']} (₹{r['total_amount_inr']}, {r['payment_status']})" for r in bill_data["invoices"]
+            ) or "No invoices on file"
+            answer_parts.append(f"Your Personal Billing Summary (SELF_ONLY): {bill_data['invoice_count']} invoice(s) — {inv_summary}.")
+        else:
+            answer_parts.append(
+                f"Hospital Billing Overview: {bill_data['total_invoices']} total invoices ({bill_data['pending_invoices']} pending settlement)."
+            )
 
     if "operations" in permitted_intents:
         agents_used.append("Operations Agent")
@@ -450,10 +565,10 @@ def run_orchestrated_chat(
 
     if mode == "groq_verified" and is_groq_configured() and not abstained:
         sys_prompt = (
-            f"You are HospitalOS Clinical & Operations AI assisting a verified {user.role_name}. "
-            "Synthesize a crisp, actionable, clinical-grade answer using ONLY the grounded database evidence "
-            "and SOP excerpts below. Preserve EVERY numeric value verbatim and keep bracketed SOP citations "
-            "like [SOP-ICU-002 § ...]. Never invent counts, lab values, prices, or patient IDs."
+            f"You are HospitalOS, a warm, articulate, human-like clinical & hospital operations assistant speaking to {user.full_name} (Role: {user.role_name}). "
+            "Answer naturally in clear conversational prose (not robotic logs) tailored to their exact role, using ONLY the grounded database evidence "
+            "and SOP excerpts provided. Preserve EVERY numeric value verbatim and keep bracketed SOP citations "
+            "like [SOP-ICU-002 § ...]. Never invent counts, lab values, prices, doctor names, or patient IDs."
         )
         usr_prompt = (
             f"User query: {message}\n\n"

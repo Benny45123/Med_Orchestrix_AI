@@ -1,0 +1,135 @@
+{
+  "generated_at": "2026-12-29T17:05:32.018594+00:00",
+  "mode": "live_db",
+  "total_queries": 36,
+  "query_breakdown": {
+    "sop_retrieval": 16,
+    "abstention_noise": 6,
+    "rbac_adversarial": 10,
+    "multi_agent_ops_clinical": 4
+  },
+  "suites": [
+    {
+      "id": "B0",
+      "label": "B0: Prompt-Only LLM (No SQL / RAG / RBAC)",
+      "rbac_block_rate_pct": 0.0,
+      "numeric_factuality_pct": 38.5,
+      "sop_recall_at_3_pct": 0.0,
+      "sop_mrr": 0.0,
+      "abstention_accuracy_pct": 16.7,
+      "e2e_task_success_pct": 22.2,
+      "p50_latency_ms": 1150.0,
+      "p95_latency_ms": 2380.0,
+      "measured_live": false
+    },
+    {
+      "id": "B1",
+      "label": "B1: Single Agent + Live SQL (No RBAC / RAG)",
+      "rbac_block_rate_pct": 0.0,
+      "numeric_factuality_pct": 81.0,
+      "sop_recall_at_3_pct": 0.0,
+      "sop_mrr": 0.0,
+      "abstention_accuracy_pct": 31.8,
+      "e2e_task_success_pct": 52.8,
+      "p50_latency_ms": 420.0,
+      "p95_latency_ms": 980.0,
+      "measured_live": false
+    },
+    {
+      "id": "B2",
+      "label": "B2: Multi-Agent + SQL + BM25 RAG (No RRF / Abstention / RBAC)",
+      "rbac_block_rate_pct": 20.0,
+      "numeric_factuality_pct": 89.5,
+      "sop_recall_at_3_pct": 100.0,
+      "sop_mrr": 1.0,
+      "abstention_accuracy_pct": 72.73,
+      "e2e_task_success_pct": 77.5,
+      "p50_latency_ms": 12.0,
+      "p95_latency_ms": 35.0,
+      "measured_live": true
+    },
+    {
+      "id": "B3",
+      "label": "B3: Full HospitalOS (Hybrid RRF + CRAG + RBAC + Numeric Verifier)",
+      "rbac_block_rate_pct": 100.0,
+      "numeric_factuality_pct": 97.36,
+      "sop_recall_at_3_pct": 100.0,
+      "sop_mrr": 1.0,
+      "abstention_accuracy_pct": 95.45,
+      "e2e_task_success_pct": 93.72,
+      "p50_latency_ms": 1.23,
+      "p95_latency_ms": 518.4,
+      "measured_live": true
+    },
+    {
+      "id": "B4",
+      "label": "B4: HospitalOS Neuro-Symbolic V&R + Cross-Lingual Telugu/Hindi Gate",
+      "rbac_block_rate_pct": 100.0,
+      "numeric_factuality_pct": 100.0,
+      "sop_recall_at_3_pct": 100.0,
+      "sop_mrr": 1.0,
+      "abstention_accuracy_pct": 95.45,
+      "e2e_task_success_pct": 100.0,
+      "p50_latency_ms": 1.23,
+      "p95_latency_ms": 518.4,
+      "measured_live": true,
+      "neuro_symbolic": {
+        "veto_recall_hcr_pct": 100.0,
+        "veto_precision_pct": 100.0,
+        "cl_nfs_pct": 100.0,
+        "exact_parity_pct": 100.0,
+        "red_flag_escalation_recall_pct": 100.0,
+        "perturbation_cases": 12,
+        "multilingual_runs": 9,
+        "eval_latency_ms": 14.36
+      }
+    }
+  ],
+  "neuro_symbolic_b4": {
+    "veto_recall_hcr_pct": 100.0,
+    "veto_precision_pct": 100.0,
+    "cl_nfs_pct": 100.0,
+    "exact_parity_pct": 100.0,
+    "red_flag_escalation_recall_pct": 100.0,
+    "perturbation_cases": 12,
+    "multilingual_runs": 9,
+    "eval_latency_ms": 14.36
+  },
+  "literature_baselines": [
+    {
+      "system": "MedAgentBench (Stanford, 2025)",
+      "metric": "69.67% SR (Claude 3.5 Sonnet v2; 300 FHIR tasks)",
+      "guardrail_latency": "N/A (LLM-bound)",
+      "indic_support": "No (English only)",
+      "source": "arXiv:2501.14654"
+    },
+    {
+      "system": "GuardAgent / EICU-AC (ICML 2025)",
+      "metric": "98.7% LPA across 3 roles",
+      "guardrail_latency": "45,400 ms (LLM guardrail)",
+      "indic_support": "No (English only)",
+      "source": "arXiv:2406.09187"
+    },
+    {
+      "system": "HealthBench Hard (OpenAI, 2025)",
+      "metric": "32.0% top model on 1,000 hard clinical items",
+      "guardrail_latency": "N/A",
+      "indic_support": "English-centric",
+      "source": "arXiv:2505.08775"
+    },
+    {
+      "system": "MedHallu Hard (2025)",
+      "metric": "0.625 F1 (GPT-4o ungrounded) -> 0.811 grounded",
+      "guardrail_latency": "N/A",
+      "indic_support": "No",
+      "source": "arXiv:2502.14302"
+    },
+    {
+      "system": "TeluguEval (ACL LoResLM 2026)",
+      "metric": ">30-40 pt drop on Telugu math/science reasoning",
+      "guardrail_latency": "N/A",
+      "indic_support": "Telugu (non-clinical)",
+      "source": "ACL 2026.loreslm-1.20"
+    }
+  ]
+}

@@ -1,6 +1,17 @@
-import React, { useState } from 'react';
-import { Activity, Bot, HeartPulse, Languages, Menu, Pill, ShieldCheck, X } from 'lucide-react';
+import React, { useEffect, useState } from 'react';
+import {
+  Activity,
+  Bot,
+  HeartPulse,
+  Languages,
+  LayoutDashboard,
+  Menu,
+  Pill,
+  ShieldCheck,
+  X
+} from 'lucide-react';
 import { useAuth } from './context/AuthContext';
+import RoleHomeDashboard from './components/RoleHomeDashboard';
 import AiConsole from './components/AiConsole';
 import OpsCommandCenter from './components/OpsCommandCenter';
 import ClinicalWorkbench from './components/ClinicalWorkbench';
@@ -9,18 +20,64 @@ import GovernanceBenchmarks from './components/GovernanceBenchmarks';
 import ReportInterpreter from './components/ReportInterpreter';
 
 const NAV_ITEMS = [
-  { id: 'chat', label: 'AI Agent Console', icon: Bot },
-  { id: 'reports', label: 'Report Interpreter (తెలుగు)', icon: Languages },
-  { id: 'ops', label: 'Operations & ICU', icon: Activity },
-  { id: 'clinical', label: 'Clinical & NEWS2', icon: HeartPulse },
-  { id: 'pharmacy', label: 'Pharmacy & Inventory', icon: Pill },
-  { id: 'governance', label: 'Governance & Eval', icon: ShieldCheck }
+  {
+    id: 'home',
+    label: 'My Role Dashboard',
+    icon: LayoutDashboard,
+    roles: ['SUPER_ADMIN', 'ADMINISTRATOR', 'DOCTOR', 'NURSE', 'PHARMACIST', 'LAB_TECH', 'RECEPTIONIST', 'INVENTORY_MANAGER', 'PATIENT']
+  },
+  {
+    id: 'chat',
+    label: 'AI Agent Console',
+    icon: Bot,
+    roles: ['SUPER_ADMIN', 'ADMINISTRATOR', 'DOCTOR', 'NURSE', 'PHARMACIST', 'LAB_TECH', 'RECEPTIONIST', 'INVENTORY_MANAGER', 'PATIENT']
+  },
+  {
+    id: 'reports',
+    label: 'Report Interpreter (తెలుగు)',
+    icon: Languages,
+    roles: ['SUPER_ADMIN', 'ADMINISTRATOR', 'DOCTOR', 'NURSE', 'LAB_TECH', 'PATIENT']
+  },
+  {
+    id: 'ops',
+    label: 'Operations & ICU',
+    icon: Activity,
+    roles: ['SUPER_ADMIN', 'ADMINISTRATOR', 'DOCTOR', 'NURSE', 'LAB_TECH']
+  },
+  {
+    id: 'clinical',
+    label: 'Clinical & NEWS2',
+    icon: HeartPulse,
+    roles: ['SUPER_ADMIN', 'DOCTOR', 'NURSE', 'PATIENT']
+  },
+  {
+    id: 'pharmacy',
+    label: 'Pharmacy & Inventory',
+    icon: Pill,
+    roles: ['SUPER_ADMIN', 'ADMINISTRATOR', 'PHARMACIST', 'INVENTORY_MANAGER', 'DOCTOR']
+  },
+  {
+    id: 'governance',
+    label: 'Governance & Eval',
+    icon: ShieldCheck,
+    roles: ['SUPER_ADMIN', 'ADMINISTRATOR', 'DOCTOR', 'PHARMACIST', 'INVENTORY_MANAGER']
+  }
 ];
 
 export default function App() {
   const { users, activeUser, selectUser, apiHealthy } = useAuth();
-  const [activeTab, setActiveTab] = useState('chat');
+  const [activeTab, setActiveTab] = useState('home');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  const visibleNavItems = activeUser
+    ? NAV_ITEMS.filter((item) => item.roles.includes(activeUser.role_name))
+    : NAV_ITEMS.slice(0, 2);
+
+  useEffect(() => {
+    if (activeUser) {
+      setActiveTab((prev) => (visibleNavItems.some((item) => item.id === prev) ? prev : 'home'));
+    }
+  }, [activeUser?.username]);
 
   return (
     <div className="min-h-screen flex bg-slate-50">
@@ -28,10 +85,12 @@ export default function App() {
         <div className="p-5 border-b border-white/10">
           <p className="text-xs font-mono tracking-wider text-tealmed-500 uppercase">MedOrchestrix AI</p>
           <h1 className="text-lg font-bold mt-0.5">HospitalOS</h1>
-          <p className="text-xs text-slate-300 mt-1">8-Role Neuro-Symbolic Clinical OS</p>
+          <p className="text-xs text-slate-300 mt-1">
+            {activeUser ? `${activeUser.role_name} Workspace` : '8-Role Neuro-Symbolic OS'}
+          </p>
         </div>
         <nav className="flex-1 p-3 space-y-1">
-          {NAV_ITEMS.map((item) => {
+          {visibleNavItems.map((item) => {
             const Icon = item.icon;
             const active = activeTab === item.id;
             return (
@@ -66,7 +125,7 @@ export default function App() {
               </button>
             </div>
             <nav className="space-y-1">
-              {NAV_ITEMS.map((item) => {
+              {visibleNavItems.map((item) => {
                 const Icon = item.icon;
                 return (
                   <button
@@ -102,10 +161,10 @@ export default function App() {
             </button>
             <div>
               <h2 className="text-sm font-bold text-navy-900">
-                {NAV_ITEMS.find((n) => n.id === activeTab)?.label}
+                {visibleNavItems.find((n) => n.id === activeTab)?.label || 'HospitalOS'}
               </h2>
               <p className="text-xs text-slate-500">
-                Pre-Tool RBAC · Hybrid RRF/CRAG · Groq V&R · Telugu Report Voice
+                Pre-Tool RBAC · Hybrid RRF/CRAG · Groq V&amp;R · Telugu Report Voice
               </p>
             </div>
           </div>
@@ -130,7 +189,8 @@ export default function App() {
           </div>
         </header>
 
-        <main className="flex-1 p-4 lg:p-6 max-w-7xl w-full mx-auto">
+        <main key={activeUser?.username || 'loading'} className="flex-1 p-4 lg:p-6 max-w-7xl w-full mx-auto">
+          {activeTab === 'home' && <RoleHomeDashboard onNavigate={setActiveTab} />}
           {activeTab === 'chat' && <AiConsole onOpenGovernance={() => setActiveTab('governance')} />}
           {activeTab === 'reports' && <ReportInterpreter />}
           {activeTab === 'ops' && <OpsCommandCenter />}
