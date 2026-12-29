@@ -12,6 +12,7 @@ dependencies = [
     "pydantic-settings>=2.6.0",
     "python-dotenv>=1.0.1",
     "edge-tts>=7.4.2",
+    "python-multipart>=0.0.37",
 ]
 
 [build-system]
