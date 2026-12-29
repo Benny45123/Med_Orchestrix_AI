@@ -1,5 +1,5 @@
 import time
-from fastapi import APIRouter, Depends, HTTPException, Query, status
+from fastapi import APIRouter, Depends, HTTPException, status
 from pydantic import BaseModel, Field
 from sqlalchemy.orm import Session
 
@@ -12,9 +12,10 @@ router = APIRouter(prefix="/api/v1/knowledge", tags=["Knowledge Agent (RAG)"])
 
 
 class PolicySearchRequest(BaseModel):
-    query: str = Field(..., min_length=2, max_length=500, description="Natural-language hospital policy question")
+    query: str = Field(..., min_length=2, max_length=500)
     top_k: int = Field(default=3, ge=1, le=10)
-    category: str | None = Field(default=None, description="Optional category filter")
+    category: str | None = Field(default=None)
+    mode: str = Field(default="hybrid_rrf", description="hybrid_rrf or bm25_only")
 
 
 @router.get("/policies")
@@ -32,7 +33,7 @@ def list_hospital_policies(
         agent_invoked="Knowledge Agent (RAG)",
         tool_or_api_name="GET /api/v1/knowledge/policies",
         action_type="READ",
-        resource_type="hospital_policies",
+        resource_type="hospital_policies_sops",
         permission_result="ALLOWED",
         latency_ms=latency_ms,
         summary_text=f"Listed {len(policies)} hospital SOP documents for {user.role_name}.",
@@ -69,10 +70,10 @@ def get_hospital_policy(
         agent_invoked="Knowledge Agent (RAG)",
         tool_or_api_name=f"GET /api/v1/knowledge/policies/{policy_code}",
         action_type="READ",
-        resource_type="hospital_policies",
+        resource_type="hospital_policies_sops",
         resource_id=match["policy_code"],
         permission_result="ALLOWED",
-        latency_ms=2,
+        latency_ms=1,
         summary_text=f"Read SOP {match['policy_code']} for {user.role_name}.",
     )
     return match
@@ -85,7 +86,13 @@ def query_hospital_knowledge(
     db: Session = Depends(get_db),
 ) -> dict[str, object]:
     t0 = time.perf_counter()
-    output = search_policies(db, payload.query, top_k=payload.top_k, category=payload.category)
+    output = search_policies(
+        db,
+        payload.query,
+        top_k=payload.top_k,
+        category=payload.category,
+        mode=payload.mode,
+    )
     latency_ms = max(1, int((time.perf_counter() - t0) * 1000))
     citations = [r["citation"] for r in output["results"]]
 
@@ -96,10 +103,10 @@ def query_hospital_knowledge(
         agent_invoked="Knowledge Agent (RAG)",
         tool_or_api_name="POST /api/v1/knowledge/search",
         action_type="READ",
-        resource_type="hospital_policies",
+        resource_type="hospital_policies_sops",
         permission_result="ALLOWED",
         latency_ms=latency_ms,
-        summary_text=f"RAG search '{payload.query[:60]}' returned {len(citations)} SOP citations.",
+        summary_text=f"Hybrid RRF RAG '{payload.query[:55]}' [{output['confidence_tier']}] -> {len(citations)} citations.",
     )
     return {
         **output,
